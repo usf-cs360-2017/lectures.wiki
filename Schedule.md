@@ -218,7 +218,7 @@
 
   <td width="33%">
     <sup>04/14 Friday</sup><br/>
-    <em>No Classes &nbsp; Easter Holiday</em>
+    <em>No Classes &ndash; Easter Holiday</em>
   </td>
 </tr>
 
