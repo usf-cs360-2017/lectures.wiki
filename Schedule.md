@@ -84,7 +84,8 @@
   <td nowrap><sup>05</sup></td>
   <td width="33%">
     <sup>02/20 Monday</sup><br/>
-    [[Pending]]
+    <em>No Classes</em><br/>
+    <div align="right"><sub>President's Day</sub> <sup><sub>:statue_of_liberty:</sub></sup></div>
   </td>
 
   <td width="33%">
