@@ -26,12 +26,12 @@
   <td nowrap><sup>02</sup></td>
   <td width="33%">
     <sup>01/30 Monday</sup><br/>
-    [[Basic Charts]], [[Basic Charts in Tableau]]
+    [[Basic Charts]]
   </td>
 
   <td width="33%">
     <sup>02/01 Wednesday</sup><br/>
-    [[Basic Charts in D3]]
+    [[Basic Charts]]
   </td>
 
   <td width="33%">
@@ -51,7 +51,7 @@
 
   <td width="33%">
     <sup>02/08 Wednesday</sup><br/>
-    [[Time Series in D3]]
+    [[Time Series Data]]
   </td>
 
   <td width="33%">
@@ -67,18 +67,18 @@
   <td width="33%">
     <sup>02/13 Monday</sup><br/>
     [[Multivariate Data]]<br/>
-    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 1 Basics]]</sub>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 1]]</sub>
   </td>
 
   <td width="33%">
     <sup>02/15 Wednesday</sup><br/>
-    [[Multivariate in D3]]
+    [[Multivariate Data]]
   </td>
 
   <td width="33%">
     <sup>02/17 Friday</sup><br/>
     [[Lab 4: Multivariate]]<br/>
-    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: Homework 1 Feedback</sub>
+    <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 1</sub>
   </td>
 </tr>
 
@@ -108,7 +108,7 @@
   <td width="33%">
     <sup>02/27 Monday</sup><br/>
     [[Design Principles]]<br/>
-    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 2 Multivariate]]</sub>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 2]]</sub>
   </td>
 
   <td width="33%">
@@ -119,7 +119,7 @@
   <td width="33%">
     <sup>03/03 Friday</sup><br/>
     [[Lab 4: Redesign in BlockBuilder]]<br/>
-    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: Homework 2 Feedback</sub>
+    <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 2</sub>
   </td>
 </tr>
 
@@ -163,7 +163,7 @@
 
   <td width="33%">
     <sup>03/22 Wednesday</sup><br/>
-    [[Interactivity in D3]]
+    [[Interactivity]]
   </td>
 
   <td width="33%">
@@ -203,7 +203,7 @@
 
   <td width="33%">
     <sup>04/05 Wednesday</sup><br/>
-    [[Geospatial in D3]]
+    [[Geospatial Data]]
   </td>
 
   <td width="33%">
@@ -239,18 +239,18 @@
   <td width="33%">
     <sup>04/17 Monday</sup><br/>
     [[Hierarchy Data]]<br/>
-    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 3 Geospatial]]</sub>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 3]]</sub>
   </td>
 
   <td width="33%">
     <sup>04/19 Wednesday</sup><br/>
-    [[Hierarchy in D3]]
+    [[Hierarchy Data]]
   </td>
 
   <td width="33%">
     <sup>04/21 Friday</sup><br/>
     [[Lab 8: Hierarchy]]<br/>
-    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: Homework 3 Feedback</sub>
+    <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 3</sub>
   </td>
 </tr>
 
@@ -264,7 +264,7 @@
 
   <td width="33%">
     <sup>04/26 Wednesday</sup><br/>
-    [[Networks in D3]]
+    [[Network Data]]
   </td>
 
   <td width="33%">
@@ -279,7 +279,7 @@
   <td width="33%">
     <sup>05/01 Monday</sup><br/>
     [[Text Data]]<br/>
-    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 4 Hierarchy]]</sub>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 4]]</sub>
   </td>
 
   <td width="33%">
@@ -289,7 +289,8 @@
 
   <td width="33%">
     <sup>05/05 Friday</sup><br/>
-    [[Data Vis Talks]]
+    [[Data Vis Talks]]<br/>
+    <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 4</sub>
   </td>
 </tr>
 
