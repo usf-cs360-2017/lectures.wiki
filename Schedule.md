@@ -66,7 +66,8 @@
   <td nowrap><sup>04</sup></td>
   <td width="33%">
     <sup>02/13 Monday</sup><br/>
-    [[Multivariate Data]]
+    [[Multivariate Data]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 1 Basics]]</sub>
   </td>
 
   <td width="33%">
@@ -76,7 +77,8 @@
 
   <td width="33%">
     <sup>02/17 Friday</sup><br/>
-    [[Lab 4: Multivariate]]
+    [[Lab 4: Multivariate]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: Homework 1 Feedback</sub>
   </td>
 </tr>
 
@@ -105,17 +107,19 @@
   <td nowrap><sup>06</sup></td>
   <td width="33%">
     <sup>02/27 Monday</sup><br/>
-    [[Pending]]
+    [[Design Principles]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 2 Multivariate]]</sub>
   </td>
 
   <td width="33%">
     <sup>03/01 Wednesday</sup><br/>
-    [[Pending]]
+    [[Redesign Exercise 1]]
   </td>
 
   <td width="33%">
     <sup>03/03 Friday</sup><br/>
-    [[Pending]]
+    [[Lab 4: Redesign in BlockBuilder]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: Homework 2 Feedback</sub>
   </td>
 </tr>
 
@@ -124,17 +128,18 @@
   <td nowrap><sup>07</sup></td>
   <td width="33%">
     <sup>03/06 Monday</sup><br/>
-    [[Pending]]
+    [[Evaluation Principles]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Midterm Prototype]]</sub>
   </td>
 
   <td width="33%">
     <sup>03/08 Wednesday</sup><br/>
-    [[Pending]]
+    [[Redesign Exercise 2]]
   </td>
 
   <td width="33%">
     <sup>03/10 Friday</sup><br/>
-    [[Pending]]
+    [[Lab 5: Redesign in Tableau]]
   </td>
 </tr>
 
@@ -152,17 +157,19 @@
   <td nowrap><sup>09</sup></td>
   <td width="33%">
     <sup>03/20 Monday</sup><br/>
-    [[Pending]]
+    [[Interactivity]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Midterm Project]]</sub>
   </td>
 
   <td width="33%">
     <sup>03/22 Wednesday</sup><br/>
-    [[Pending]]
+    [[Interactivity in D3]]
   </td>
 
   <td width="33%">
     <sup>03/24 Friday</sup><br/>
-    [[Pending]]
+    [[Lab 6: Interactivity]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: Midterm Feedback</sub>
   </td>
 </tr>
 
@@ -171,17 +178,17 @@
   <td nowrap><sup>10</sup></td>
   <td width="33%">
     <sup>03/27 Monday</sup><br/>
-    [[Pending]]
+    [[Data Vis Talks]]
   </td>
 
   <td width="33%">
     <sup>03/29 Wednesday</sup><br/>
-    [[Pending]]
+    [[Data Vis Talks]]
   </td>
 
   <td width="33%">
     <sup>03/31 Friday</sup><br/>
-    [[Pending]]
+    [[Data Vis Talks]]
   </td>
 </tr>
 
@@ -190,17 +197,18 @@
   <td nowrap><sup>11</sup></td>
   <td width="33%">
     <sup>04/03 Monday</sup><br/>
-    [[Pending]]
+    [[Geospatial Data]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Project Dataset]]</sub>
   </td>
 
   <td width="33%">
     <sup>04/05 Wednesday</sup><br/>
-    [[Pending]]
+    [[Geospatial in D3]]
   </td>
 
   <td width="33%">
     <sup>04/07 Friday</sup><br/>
-    [[Pending]]
+    [[Lab 7: Geospatial]]
   </td>
 </tr>
 
@@ -209,13 +217,13 @@
   <td nowrap><sup>12</sup></td>
   <td width="33%">
     <sup>04/10 Monday</sup><br/>
-    [[Pending]]<br/>
+    [[Data Vis Talks]]<br/>
     <div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
   <td width="33%">
     <sup>04/12 Wednesday</sup><br/>
-    [[Pending]]
+    [[Data Vis Talks]]
   </td>
 
   <td width="33%">
@@ -230,17 +238,19 @@
   <td nowrap><sup>13</sup></td>
   <td width="33%">
     <sup>04/17 Monday</sup><br/>
-    [[Pending]]
+    [[Hierarchy Data]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 3 Geospatial]]</sub>
   </td>
 
   <td width="33%">
     <sup>04/19 Wednesday</sup><br/>
-    [[Pending]]
+    [[Hierarchy in D3]]
   </td>
 
   <td width="33%">
     <sup>04/21 Friday</sup><br/>
-    [[Pending]]
+    [[Lab 8: Hierarchy]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: Homework 3 Feedback</sub>
   </td>
 </tr>
 
@@ -249,17 +259,17 @@
   <td nowrap><sup>14</sup></td>
   <td width="33%">
     <sup>04/24 Monday</sup><br/>
-    [[Pending]]
+    [[Network Data]]
   </td>
 
   <td width="33%">
     <sup>04/26 Wednesday</sup><br/>
-    [[Pending]]
+    [[Networks in D3]]
   </td>
 
   <td width="33%">
     <sup>04/28 Friday</sup><br/>
-    [[Pending]]
+    [[Data Vis Talks]]
   </td>
 </tr>
 
@@ -268,17 +278,18 @@
   <td nowrap><sup>15</sup></td>
   <td width="33%">
     <sup>05/01 Monday</sup><br/>
-    [[Pending]]
+    [[Text Data]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 4 Hierarchy]]</sub>
   </td>
 
   <td width="33%">
     <sup>05/03 Wednesday</sup><br/>
-    [[Pending]]
+    [[Distribution Data]]
   </td>
 
   <td width="33%">
     <sup>05/05 Friday</sup><br/>
-    [[Pending]]
+    [[Data Vis Talks]]
   </td>
 </tr>
 
@@ -287,12 +298,13 @@
   <td nowrap><sup>16</sup></td>
   <td width="33%">
     <sup>05/08 Monday</sup><br/>
-    [[Pending]]
+    [[Prototype Evaluation]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Project Prototype]]</sub>
   </td>
 
   <td width="33%">
     <sup>05/10 Wednesday</sup><br/>
-    [[Pending]]<br/>
+    [[Course Conclusion]]<br/>
     <div align="right"><sub>Classes End</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
@@ -304,13 +316,11 @@
   <td nowrap><sup>FW</sup></td>
   <td width="33%">
     <sup>05/15 Monday</sup><br/>
-    [[Pending]]
+    [[Project Presentations]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Final Project]]</sub>
   </td>
 
-  <td width="33%">
-    <sup>05/17 Wednesday</sup><br/>
-    [[Pending]]
-  </td>
+  <td width="33%">&nbsp;</td>
 
   <td width="33%">&nbsp;</td>
 </tr>
