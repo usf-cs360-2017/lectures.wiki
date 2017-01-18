@@ -4,6 +4,31 @@ Pending
 
 ## Schedule
 
+<table width="100%">
+<thead>
+<tr>
+<th>Week</th>
+<th>Monday</th>
+<th>Wednesday</th>
+<th>Friday</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>05</td>
+<td>N/A</td>
+<td>Feb 22:
+<ol>
+    <li>Pending
+    <li>Pending
+    <li>Pending
+    <li>Pending
+</ol></td>
+<td><ol><li>Pending<li>Pending<li>Pending<li>Pending</ol></td>
+</tr>
+</tbody>
+</table>
+
 ### Week 05
 
 <table width="100%">
