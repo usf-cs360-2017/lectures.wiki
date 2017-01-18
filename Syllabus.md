@@ -58,7 +58,7 @@ The following are the policies specific to this course. The policies for this cl
 
 <h3>Grade Breakdown</h3>
 
-<p>Students that meet the <a href="#pass-requirements">Pass Requirements</a> will have the final grade for this course calculated based on a mix of projects (2), homework (4), labs (8), and participation assignments (including presentations and feedback). The specific breakdown is as follows:</p>
+<p>Students that meet the <a href="#pass-requirements">Pass Requirements</a> will have the final grade for this course calculated based on a mix of projects (2), homework (≈4), labs (≈9), and participation assignments (including presentations and feedback). The specific breakdown is as follows:</p>
 
 <table><tbody>
 <tr><td align="right">10%</td><td>Participation</td></tr>
