@@ -45,7 +45,7 @@
   <td nowrap><sup>03</sup></td>
   <td width="33%">
     <sup>02/06 Monday</sup><br/>
-    [[Time Series Visualization]]<br/>
+    [[Time Series Data]]<br/>
     <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Midterm Groups]]</sub>
   </td>
 
@@ -66,7 +66,7 @@
   <td nowrap><sup>04</sup></td>
   <td width="33%">
     <sup>02/13 Monday</sup><br/>
-    [[Multivariate Visualization]]
+    [[Multivariate Data]]
   </td>
 
   <td width="33%">
@@ -91,12 +91,12 @@
 
   <td width="33%">
     <sup>02/22 Wednesday</sup><br/>
-    [[Pending]]
+    [[Data Vis Talks]]
   </td>
 
   <td width="33%">
     <sup>02/24 Friday</sup><br/>
-    [[Pending]]
+    [[Data Vis Talks]]
   </td>
 </tr>
 
