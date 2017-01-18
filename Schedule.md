@@ -16,7 +16,7 @@
 
   <td width="33%">
     <sup>01/27 Friday</sup><br/>
-    [[Lab 1 Portfolio Setup]]<br/>
+    [[Lab 1 Portfolio]]<br/>
     <div align="right"><sub>Add Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
@@ -36,7 +36,7 @@
 
   <td width="33%">
     <sup>02/03 Friday</sup><br/>
-    [[Lab 2 Basic Charts]]
+    [[Lab 2 Basics]]
   </td>
 </tr>
 
