@@ -28,8 +28,8 @@ This course will introduce students to the field of data visualization. Students
 
 #### Office Hours
 
-:calendar: Pending  
-:clock1: Pending  
+:calendar: Mondays, 1:00pm &ndash; 2:00pm  
+:calendar: Thursdays, 1:00pm &ndash; 3:00pm  
 :card_index: *and by appointment*
 
 ### Teacher Assistant
