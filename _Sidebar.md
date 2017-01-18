@@ -8,5 +8,5 @@
 [[Projects]]
 
 [Calendar](#)  
-[Canvas](#)  
+[Canvas](https://usfca.instructure.com/courses/1566061)  
 [Piazza](#)
