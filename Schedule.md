@@ -6,12 +6,12 @@
   <td nowrap><sup>01</sup></td>
   <td width="33%">
     <sup>01/23 Monday</sup><br/>
-    [[Syllabus]], [[Motivation]], [[Terminology]]
+    [[Introduction]]
   </td>
 
   <td width="33%">
     <sup>01/25 Wednesday</sup><br/>
-    [[Perception]], [[Optical Illusions]]
+    [[Perception]]
   </td>
 
   <td width="33%">
@@ -118,7 +118,7 @@
 
   <td width="33%">
     <sup>03/03 Friday</sup><br/>
-    [[Lab 4: Redesign in BlockBuilder]]<br/>
+    [[Lab 4: Redesign]]<br/>
     <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 2</sub>
   </td>
 </tr>
@@ -139,7 +139,7 @@
 
   <td width="33%">
     <sup>03/10 Friday</sup><br/>
-    [[Lab 5: Redesign in Tableau]]
+    [[Lab 5: Redesign]]
   </td>
 </tr>
 
