@@ -6,17 +6,17 @@
   <td nowrap><sup>01</sup></td>
   <td width="33%">
     <sup>01/23 Monday</sup><br/>
-    [[Pending]]
+    [[Syllabus]], [[Motivation]], [[Terminology]]
   </td>
 
   <td width="33%">
     <sup>01/25 Wednesday</sup><br/>
-    [[Pending]]
+    [[Perception]], [[Optical Illusions]]
   </td>
 
   <td width="33%">
     <sup>01/27 Friday</sup><br/>
-    [[Pending]]<br/>
+    [[Lab 1: Portfolio Setup]]<br/>
     <div align="right"><sub>Add Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
@@ -26,17 +26,17 @@
   <td nowrap><sup>02</sup></td>
   <td width="33%">
     <sup>01/30 Monday</sup><br/>
-    [[Pending]]
+    [[Basic Charts]], [[Basic Charts in Tableau]]
   </td>
 
   <td width="33%">
     <sup>02/01 Wednesday</sup><br/>
-    [[Pending]]
+    [[Basic Charts in D3]]
   </td>
 
   <td width="33%">
     <sup>02/03 Friday</sup><br/>
-    [[Pending]]
+    [[Lab 2: Basic Charts]]
   </td>
 </tr>
 
@@ -45,17 +45,18 @@
   <td nowrap><sup>03</sup></td>
   <td width="33%">
     <sup>02/06 Monday</sup><br/>
-    [[Pending]]
+    [[Time Series Visualization]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Midterm Groups]]</sub>
   </td>
 
   <td width="33%">
     <sup>02/08 Wednesday</sup><br/>
-    [[Pending]]
+    [[Time Series in D3]]
   </td>
 
   <td width="33%">
     <sup>02/10 Friday</sup><br/>
-    [[Pending]]<br/>
+    [[Lab 3: Time Series]]<br/>
     <div align="right"><sub>Drop Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
@@ -65,17 +66,17 @@
   <td nowrap><sup>04</sup></td>
   <td width="33%">
     <sup>02/13 Monday</sup><br/>
-    [[Pending]]
+    [[Multivariate Visualization]]
   </td>
 
   <td width="33%">
     <sup>02/15 Wednesday</sup><br/>
-    [[Pending]]
+    [[Multivariate in D3]]
   </td>
 
   <td width="33%">
     <sup>02/17 Friday</sup><br/>
-    [[Pending]]
+    [[Lab 4: Multivariate]]
   </td>
 </tr>
 
