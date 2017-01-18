@@ -16,7 +16,7 @@
 
   <td width="33%">
     <sup>01/27 Friday</sup><br/>
-    [[Lab 1: Portfolio Setup]]<br/>
+    [[Lab 1 Portfolio Setup]]<br/>
     <div align="right"><sub>Add Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
@@ -36,7 +36,7 @@
 
   <td width="33%">
     <sup>02/03 Friday</sup><br/>
-    [[Lab 2: Basic Charts]]
+    [[Lab 2 Basic Charts]]
   </td>
 </tr>
 
@@ -56,7 +56,7 @@
 
   <td width="33%">
     <sup>02/10 Friday</sup><br/>
-    [[Lab 3: Time Series]]<br/>
+    [[Lab 3 Time Series]]<br/>
     <div align="right"><sub>Drop Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
@@ -77,7 +77,7 @@
 
   <td width="33%">
     <sup>02/17 Friday</sup><br/>
-    [[Lab 4: Multivariate]]<br/>
+    [[Lab 4 Multivariate]]<br/>
     <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 1</sub>
   </td>
 </tr>
@@ -118,7 +118,7 @@
 
   <td width="33%">
     <sup>03/03 Friday</sup><br/>
-    [[Lab 4: Redesign]]<br/>
+    [[Lab 5 Redesign]]<br/>
     <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 2</sub>
   </td>
 </tr>
@@ -139,7 +139,7 @@
 
   <td width="33%">
     <sup>03/10 Friday</sup><br/>
-    [[Lab 5: Redesign]]
+    [[Lab 6 Evaluation]]
   </td>
 </tr>
 
@@ -168,7 +168,7 @@
 
   <td width="33%">
     <sup>03/24 Friday</sup><br/>
-    [[Lab 6: Interactivity]]<br/>
+    [[Lab 7 Interactivity]]<br/>
     <sup><sub>:memo:</sub></sup> <sub>Due: Midterm Feedback</sub>
   </td>
 </tr>
@@ -208,7 +208,7 @@
 
   <td width="33%">
     <sup>04/07 Friday</sup><br/>
-    [[Lab 7: Geospatial]]
+    [[Lab 8 Geospatial]]
   </td>
 </tr>
 
@@ -249,7 +249,7 @@
 
   <td width="33%">
     <sup>04/21 Friday</sup><br/>
-    [[Lab 8: Hierarchy]]<br/>
+    [[Lab 9 Hierarchy]]<br/>
     <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 3</sub>
   </td>
 </tr>
