@@ -93,12 +93,12 @@
 
   <td width="33%">
     <sup>02/22 Wednesday</sup><br/>
-    [[Data Vis Talks]]
+    <em>[[Data Vis Talks]]</em>
   </td>
 
   <td width="33%">
     <sup>02/24 Friday</sup><br/>
-    [[Data Vis Talks]]
+    <em>[[Data Vis Talks]]</em>
   </td>
 </tr>
 
@@ -169,7 +169,7 @@
   <td width="33%">
     <sup>03/24 Friday</sup><br/>
     [[Lab 6: Interactivity]]<br/>
-    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: Midterm Feedback</sub>
+    <sup><sub>:memo:</sub></sup> <sub>Due: Midterm Feedback</sub>
   </td>
 </tr>
 
@@ -178,17 +178,17 @@
   <td nowrap><sup>10</sup></td>
   <td width="33%">
     <sup>03/27 Monday</sup><br/>
-    [[Data Vis Talks]]
+    <em>[[Data Vis Talks]]</em>
   </td>
 
   <td width="33%">
     <sup>03/29 Wednesday</sup><br/>
-    [[Data Vis Talks]]
+    <em>[[Data Vis Talks]]</em>
   </td>
 
   <td width="33%">
     <sup>03/31 Friday</sup><br/>
-    [[Data Vis Talks]]
+    <em>[[Data Vis Talks]]</em>
   </td>
 </tr>
 
@@ -217,13 +217,13 @@
   <td nowrap><sup>12</sup></td>
   <td width="33%">
     <sup>04/10 Monday</sup><br/>
-    [[Data Vis Talks]]<br/>
+    <em>[[Data Vis Talks]]</em><br/>
     <div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
   <td width="33%">
     <sup>04/12 Wednesday</sup><br/>
-    [[Data Vis Talks]]
+    <em>[[Data Vis Talks]]</em>
   </td>
 
   <td width="33%">
@@ -269,7 +269,7 @@
 
   <td width="33%">
     <sup>04/28 Friday</sup><br/>
-    [[Data Vis Talks]]
+    <em>[[Data Vis Talks]]</em>
   </td>
 </tr>
 
@@ -289,7 +289,7 @@
 
   <td width="33%">
     <sup>05/05 Friday</sup><br/>
-    [[Data Vis Talks]]<br/>
+    <em>[[Data Vis Talks]]</em><br/>
     <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 4</sub>
   </td>
 </tr>
