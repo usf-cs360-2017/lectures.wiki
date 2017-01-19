@@ -31,6 +31,6 @@ Use the Scheduler in [Canvas](https://usfca.instructure.com/courses/1566061) to 
 
 ## Feedback
 
-Students are expected to attend every talk, and provide the speaker 1 to 2 sentences of constructive feedback. Example feedback includes gently encouraging the speaker to speak louder or slower, asking followup questions about the topic, or expressing interest in specific aspects of the talk. Simple feedback such as "Good job" or "Interesting topic" do not qualify. 
+Students are expected to attend every talk, and provide the speaker 1 to 2 sentences of constructive feedback. Feedback will be given through [graded discussion](https://usfca.instructure.com/courses/1566061/discussion_topics) assignments on Canvas. 
 
-Feedback will be given through [graded discussion](https://usfca.instructure.com/courses/1566061/discussion_topics) assignments on Canvas. 
+Example feedback includes gently encouraging the speaker to speak louder or slower, asking followup questions about the topic, or expressing interest in specific aspects of the talk. Simple feedback such as "Good job" or "Interesting topic" do not qualify. 
