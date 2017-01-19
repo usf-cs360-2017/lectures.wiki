@@ -2,7 +2,11 @@ All students must give a 10 minute talk on a topic in data visualization. The po
 
 ## Details
 
-Students must select a relevant data visualization topic, research that topic, prepare a talk (either a slide-based presentation, a live demonstration, or a mix between the two), and deliver that talk in class. The total prep time should be around 2 hours. The talk itself must be at least 8 minutes, and may not exceed 10 minutes. Talks under 8 minutes will be docked 10% per minute, and talks over 10 minutes will be cut off. Credit for the data vis talk will be entered in the "[Data Vis Talk](https://usfca.instructure.com/courses/1566061/assignments/6642302)" assignment on Canvas.
+Students must select a relevant data visualization topic, research that topic, prepare a talk (either a slide-based presentation, a live demonstration, or a mix between the two), and deliver that talk in class. 
+
+The total prep time should be around 2 hours. The talk itself must be at least 8 minutes, and may not exceed 10 minutes. Talks under 8 minutes will be docked 10% per minute, and talks over 10 minutes will be cut off. 
+
+Credit for the data vis talk will be entered in the "[Data Vis Talk](https://usfca.instructure.com/courses/1566061/assignments/6642302)" assignment on Canvas.
 
 ## Topics
 
