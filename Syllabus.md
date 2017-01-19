@@ -23,7 +23,7 @@ This course will introduce students to the field of data visualization. Students
 
 **Professor Sophie Engle**  
 :link: [sjengle.cs.usfca.edu](http://sjengle.cs.usfca.edu)  
-:email: [sjengle@cs.usfca.edu](mailto:sjengle@cs.usfca.edu)  
+:email: ~~[sjengle@cs.usfca.edu](mailto:sjengle@cs.usfca.edu)~~ <sup><em>*Use [Piazza](https://piazza.com/class/iy3hxros6cr6q7) to contact.</em></sup>  
 :school: Harney Science Center 531/532
 
 #### Office Hours
@@ -34,19 +34,34 @@ This course will introduce students to the field of data visualization. Students
 
 ### Teacher Assistant
 
-Pending
+**Casey Haber**  
+:email: ~~[cahaber@dons.usfca.edu](mailto:cahaber@dons.usfca.edu)~~ <sup><em>*Use [Piazza](https://piazza.com/class/iy3hxros6cr6q7) to contact.</em></sup>
 
 ### Prerequisites
 
-Pending
+You must have completed **CS 212 Software Development** or **CS 245 Data Structures and Algorithms** with a grade of C or better *before* taking this course.
 
 ### Required Materials
 
-Pending
+There are no required books for this course. However, you will need access to a laptop or tablet to participate in lab exercises in class. 
+
+You will also be required to sign up for a [Github account](https://education.github.com/pack) if you do not have one already. You will also be provided a [Tableau Desktop Student License](https://www.tableau.com/academic/students) if you do not already have one.
 
 ### Learning Outcomes
 
-Pending
+At the end of this course, students should be able to:
+
+  - Understand basic principles of data visualization
+
+  - Understand how to evaluate existing visualizations
+
+  - Understand how to design and prototype standard visualization techniques
+
+Assessment of these outcomes will be done by a combination of participation exercises, labs, homework, and projects.
+
+## Weekly Schedule
+
+Please see the [[Schedule]] for the tentative course schedule, including topics and deadlines. The final exam slot  (used for final project presentations) is May 15, 2017 from 3:00pm to 5:00pm. 
 
 ## Course Requirements
 
