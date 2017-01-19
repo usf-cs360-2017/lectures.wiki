@@ -57,6 +57,7 @@
   <td width="33%">
     <sup>02/10 Friday</sup><br/>
     [[Lab 3 Time Series]]<br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Talk Signup]]</sub><br/>
     <div align="right"><sub>Drop Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
