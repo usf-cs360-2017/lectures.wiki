@@ -85,7 +85,7 @@ There may be other forms of participation assignments as well, such as attending
 
 ### Lab Exercises
 
-There will be several lab exercises assigned in class throughout the semester. Students may work in groups on these lab exercises, but must submit their work individually. These exercises are designed to give students more practice with different visualization techniques and opportunities to explore different datasets. 
+There will be several lab exercises assigned in class throughout the semester. Students may work in groups on these lab exercises, but must submit their work individually. These exercises are designed to give students more practice with different visualization techniques or tools, and opportunities to explore different datasets. They will primarily be graded on a pass/fail basis.
 
 <sup><sub>:hourglass_flowing_sand:</sub></sup> <sub><em>1 hour per lab in class (optionally 1 to 2 hours outside of class)</em></sub>
 
