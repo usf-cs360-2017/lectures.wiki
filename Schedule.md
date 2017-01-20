@@ -219,6 +219,7 @@
   <td width="33%">
     <sup>04/10 Monday</sup><br/>
     <em>[[Data Vis Talks]]</em><br/>
+    <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Project Sketch]]</sub><br/>
     <div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
