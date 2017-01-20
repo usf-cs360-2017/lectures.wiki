@@ -71,17 +71,31 @@ Students must complete a mix of participation assignments, in class lab exercise
 
 Pending
 
+<sup><sub>:hourglass_flowing_sand:</sub></sup> <sub><em>1 to 2 hours outside of class</em></sub>
+
 ### Lab Exercises
 
 Pending
 
+<sup><sub>:hourglass_flowing_sand:</sub></sup> <sub><em>1 hour per lab in class (optionally 1 to 2 hours outside of class)</em></sub>
+
 ### Homework Assignments
 
-Pending
+There will be several programming homework assignments throughout the semester. These assignments must be completed individually. Grading will be based on functionality (not aesthetics). Each homework assignment will have an associated list of core features and extra features. Students must successfully implement all of the core features to earn a "C" letter grade on the assignment. Once the core features are completed, students may complete additional extra features to earn a "B" or higher letter grade. 
 
-### Projects
+<sup><sub>:hourglass_flowing_sand:</sub></sup> <sub><em>8 to 10 hours per assignment outside of class (1 weeks of work)</em></sub>
 
-Pending
+### Midterm Project
+
+Instead of a midterm exam, students will complete a midterm project. The midterm project will be completed in groups of 2 to 4 people. The dataset will be provided for the midterm project. Each group must complete a project prototype in Tableau, a project demonstration video, and a project website. Students must additionally provide feedback on each others demonstration videos.
+
+<sup><sub>:hourglass_flowing_sand:</sub></sup> <sub><em>16 to 20 hours per project outside of class (2 weeks of work)</em></sub>
+
+### Final Project
+
+Instead of a final exam, students will complete a final project. The final project will be completed individually. Students will propose their own dataset for the final project. Once approved, students must complete a project sketch in Tableau, a project prototype in D3, a project demonstration video, and project website. Students must additionally provide feedback on each others prototypes and give a poster presentation during finals week. 
+
+<sup><sub>:hourglass_flowing_sand:</sub></sup> <sub><em>24 to 30 hours per project outside of class (3 weeks of work)</em></sub>
 
 ## Course Policies
 
