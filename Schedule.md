@@ -331,4 +331,4 @@
 </tbody>
 </table>
 
-<p><sup><em>**This schedule is only for lecture material. See Canvas for assignment deadlines.</em></sup></p>
+<p><sup><em>**This is a tentative schedule and subject to change.</em></sup></p>
