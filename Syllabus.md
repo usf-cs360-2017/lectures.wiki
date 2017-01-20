@@ -65,6 +65,22 @@ Please see the [[Schedule]] for the tentative course schedule, including topics 
 
 ## Course Requirements
 
+Students must complete a mix of participation assignments, in class lab exercises, programming homework assignments, and projects. The following subsections provide additional details on each.
+
+### Participation Assignments
+
+Pending
+
+### Lab Exercises
+
+Pending
+
+### Homework Assignments
+
+Pending
+
+### Projects
+
 Pending
 
 ## Course Policies
@@ -281,7 +297,7 @@ Students should be aware of university-wide deadlines for registration, financia
 
 Some key deadlines are highlighted below:
 
-- **Drop Deadline: Friday, February 10, 2017 (Census Date)**
+- **Drop Deadline:** Friday, February 10, 2017 (Census Date)
 
   Students who wish to have the tuition charges reversed on their student account should withdraw from the course(s) by the end of the business day on the last day to withdraw with tuition credit (census date). Also, note that:
   > Following the census date in any term, classes dropped will receive a "W" symbol representing the fact that the class was dropped after the census date; the only exceptions to be made are classes canceled by the dean of the college, or a change from one section to another of the same course. Students are liable for the tuition for all courses withdrawn after the census dates.
