@@ -69,9 +69,19 @@ Students must complete a mix of participation assignments, in class lab exercise
 
 ### Participation Assignments
 
-Pending
+Students must participate in discussions and exercises both in and outside of class. Since these assignments are often subjective and have no single "correct" answer, they are graded based on effort. Example participation assignments include:
 
-<sup><sub>:hourglass_flowing_sand:</sub></sup> <sub><em>1 to 2 hours outside of class</em></sub>
+  - **Data Vis Talks:** Students are expected to give a 10 minute talk in class on a topic in data visualization. Students must select a relevant data visualization topic, research that topic, prepare a talk (either a slide-based presentation, a live demonstration, or a mix between the two), and deliver that talk in class. 
+
+  - **Homework Feedback:** Students are expected to provide peer feedback for all homework assignments. Students will be randomly assigned 2 to 3 other submissions to review, and given four days to complete the feedback.
+
+  - **Graded Discussions:** There may occasionally be graded discussions posted either on Canvas or Piazza. For example, students are expected to provide constructive comments in the form of graded discussions for all data vis talks given in class.
+
+All feedback and discussions must be professional, substantive, constructive, and follow the [student conduct code](#student-conduct) for the university.
+
+There may be other forms of participation assignments as well, such as attending data visualization speakers or meetups, and participating in various surveys or user studies.
+
+<sup><sub>:hourglass_flowing_sand:</sub></sup> <sub><em>1 to 2 hours outside of class per assignment</em></sub>
 
 ### Lab Exercises
 
