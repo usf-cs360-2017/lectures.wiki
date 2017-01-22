@@ -3,6 +3,10 @@
 - [[Motivation]]
 - [[Terminology]]
 
+## Tableau Demo
+
+- [[Anscombe's Quartet]]
+
 ## Resources
 
 - [[Syllabus]]
