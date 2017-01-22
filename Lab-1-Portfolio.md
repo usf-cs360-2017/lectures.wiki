@@ -1,3 +1,7 @@
+:warning: *Do not start labs early! Lab requirements frequently change up until class time.* 
+
+## Github Account
+
 Pending
 
 ## Portfolio Website
@@ -16,3 +20,8 @@ From this point on, you have completed the bare minimum to receive credit for th
 
   - Pending
 
+## Tableau Desktop
+
+This does not need to be completed in class, but must be completed before the next lab. 
+
+  - Pending
