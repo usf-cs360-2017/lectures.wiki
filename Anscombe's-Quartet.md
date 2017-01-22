@@ -43,4 +43,4 @@
 
 7. *Optional:* Under the "Dimensions" panel, drag "Group" to the "Columns" panel *before* the "X" dimension. This will give you the small multiples view.
 
-    <a href="https://usf-cs360-2017.github.io/lectures/anscombe/multiples.png"><img src="https://usf-cs360-2017.github.io/lectures/anscombe/multiples.png" height="250"></a>
+<a href="https://usf-cs360-2017.github.io/lectures/anscombe/multiples.png"><img src="https://usf-cs360-2017.github.io/lectures/anscombe/multiples.png" height="250"></a>
