@@ -37,6 +37,11 @@ This course will introduce students to the field of data visualization. Students
 **Casey Haber**  
 :email: ~~[cahaber@dons.usfca.edu](mailto:cahaber@dons.usfca.edu)~~ <sup><em>*Use [Piazza](https://piazza.com/class/iy3hxros6cr6q7) to contact.</em></sup>
 
+**Kian Sheik**  
+:email: ~~[kasheik@dons.usfca.edu](mailto:kasheik@dons.usfca.edu)~~ <sup><em>*Use [Piazza](https://piazza.com/class/iy3hxros6cr6q7) to contact.</em></sup>
+
+*Office hours to be announced.*
+
 ### Prerequisites
 
 You must have completed **CS 212 Software Development** or **CS 245 Data Structures and Algorithms** with a grade of C or better *before* taking this course.
