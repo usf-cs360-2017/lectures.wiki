@@ -5,7 +5,7 @@
 
 ## Tableau Demo
 
-- [[Anscombe's Quartet]]
+- [Anscombe's Quartet](../../blob/master/Anscombe%27s%20Quartet)
 
 ## Resources
 
