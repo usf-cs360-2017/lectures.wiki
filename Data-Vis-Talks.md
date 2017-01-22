@@ -18,6 +18,7 @@ Valid topics include any tools, techniques, research papers, examples, books, bl
   - <https://eagereyes.org/section/influences>
   - <http://www.visualcinnamon.com/resources>
   - <https://courses.cs.washington.edu/courses/cse512/16sp/resources.html>
+  - <http://dataviz.tools/>
 
 Students are encouraged to post their topic on [Piazza](https://piazza.com/class/iy3hxros6cr6q7) to have it approved by the instructor.
 
