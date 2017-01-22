@@ -8,7 +8,7 @@
 
 ## Simple Table
 
-![](https://usf-cs360-2017.github.io/lectures/anscombe/table.png)  
+<a href="https://usf-cs360-2017.github.io/lectures/anscombe/table.png"><img src="https://usf-cs360-2017.github.io/lectures/anscombe/table.png" height="250"></a><br/>
 :cinema: [Walkthrough Video](https://youtu.be/tohwAzdmpP8)
 
 1. Under the "Dimensions" panel, drag "Group" and "Measure Names" to the "Columns" panel. Make sure "Group" appears *before* "Measure Names".
@@ -25,7 +25,7 @@
 
 ## Simple Scatterplot
 
-Pending
+<a href="https://usf-cs360-2017.github.io/lectures/anscombe/scatter.png"><img src="https://usf-cs360-2017.github.io/lectures/anscombe/scatter.png" height="250"></a>
 
 0. Create a new worksheet.
 
@@ -42,3 +42,5 @@ Pending
 6. Right-click the plot area and select "Trend Lines" and "Edit Trend Lines" from the menu. Unselect "Show Confidence Bands" from the dialog box.
 
 7. *Optional:* Under the "Dimensions" panel, drag "Group" to the "Columns" panel *before* the "X" dimension. This will give you the small multiples view.
+
+    <a href="https://usf-cs360-2017.github.io/lectures/anscombe/multiples.png"><img src="https://usf-cs360-2017.github.io/lectures/anscombe/multiples.png" height="250"></a>
