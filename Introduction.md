@@ -1,7 +1,7 @@
 ## Lecture Slides
 
-- [[Motivation]]
-- [[Terminology]]
+- [Motivation](../../blob/master/Introduction/Motivation.pdf)
+- [Terminology](../../blob/master/Introduction/Terminology.pdf)
 
 ## Tableau Demo
 
