@@ -1,6 +1,6 @@
 ## Getting Started
 
-:octocat: [Download Data](#)
+:octocat: [Download Data](https://usf-cs360-2017.github.io/lectures/anscombe/anscombe.csv)
 
 1. Under the "Data" menu, select "Connect" » "To a File" » "Text File" and then open `anscombe.csv` from the dialog window.
 
@@ -8,6 +8,7 @@
 
 ## Simple Table
 
+![](https://usf-cs360-2017.github.io/lectures/anscombe/table.png)  
 :cinema: [Walkthrough Video](https://youtu.be/tohwAzdmpP8)
 
 1. Under the "Dimensions" panel, drag "Group" and "Measure Names" to the "Columns" panel. Make sure "Group" appears *before* "Measure Names".
