@@ -44,6 +44,8 @@ This does not need to be completed in class, but must be completed before the ne
 
 The license provided is only active for this semester, and there are a limited number. Alternatively, you can request your own student license (free) which lasts a full year and can be renewed every year you are a student.
 
+Your first Tableau lab will be next week. I suggest you try to recreate the [Anscombe's Quartet](../tree/master/Anscombe's%20Quartet) example shown in class before then. (There are steps provided in the repository itself.)
+
 ## Learn HTML and JavaScript
 
 You will need to know basic HTML and CSS (especially CSS selectors), and basic JavaScript. Here are just a few of the *many* resources on the web for learning HTML, CSS, and JavaScript. 
