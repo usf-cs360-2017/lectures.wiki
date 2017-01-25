@@ -1,4 +1,16 @@
-There are many parts to this lab, and not all of it must be done for credit or in class. **To receive credit for this lab, you must submit your [Portfolio Website](#portfolio-website) link in Canvas before the end of class.**
+There are many parts to this lab, and not all of it must be done for credit or in class. **To receive credit for this lab, you must submit your [Survey Responses](https://usfca.instructure.com/courses/1566061/quizzes/2309709) and [Portfolio Website](#portfolio-website) link in Canvas before the end of class.**
+
+## Top 10 Events Survey
+
+We will use many datasets to illustrate basic charts next week. To make things a little more interesting, one of these will be crafted from this course! 
+
+Specifically, we will compare our results to the Pew Research Center Survey "[Americans Name the 10 Most Significant Historic Events of Their Lifetimes](http://www.people-press.org/2016/12/15/americans-name-the-10-most-significant-historic-events-of-their-lifetimes/)." 
+
+You must take this survey on Canvas to earn participation credit, but can answer "N/A" or "Decline to State" for any question you do not want to answer. The survey is located at:
+
+<https://usfca.instructure.com/courses/1566061/quizzes/2309709>
+
+:alarm_clock: Due at 3:20pm Friday, January 27, 2017.
 
 ## Github Account
 
@@ -33,6 +45,8 @@ For this lab, create your portfolio website and submit a link in Canvas. Specifi
 From this point on, you have completed the bare minimum to receive credit for this lab. However, I suggest you continue to improve your portfolio website after submitting. Consider using a modern framework like [Bootstrap](http://getbootstrap.com/) to make your portfolio* more professional. 
 
 <sup>*[For example, I use Bootstrap, Jekyll, and GitHub Pages for my website.](http://sjengle.cs.usfca.edu/)</sup>
+
+:alarm_clock: Due at 3:20pm Friday, January 27, 2017.
 
 ## Tableau Desktop
 
