@@ -2,7 +2,9 @@
 
 ## Github Account
 
-Pending
+If you do not yet have a **professional** GitHub account, sign up for a free account at <https://github.com/join>. I recommend you use your `@usfca.edu` email address and setup your profile to show your full name and a profile picture. This will be important for finding internships later!
+
+If you have not yet signed up for the [Github Student Developer Pack](https://education.github.com/pack), do that as well. You will get free private repositories on your account, as well as a bunch of other perks.
 
 ## Portfolio Website
 
