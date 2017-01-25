@@ -43,3 +43,17 @@ If you have your laptop with you, please install Tableau Desktop using these ins
 This does not need to be completed in class, but must be completed before the next lab. There is also a free [Tableau Mobile](https://www.tableau.com/products/mobile) app for tablets and phones you may wish to install.
 
 The license provided is only active for this semester, and there are a limited number. Alternatively, you can request your own student license (free) which lasts a full year and can be renewed every year you are a student.
+
+## Learn HTML and JavaScript
+
+You will need to know basic HTML and CSS (especially CSS selectors), and basic JavaScript. Here are just a few of the *many* resources on the web for learning HTML, CSS, and JavaScript. 
+
+- Codecademy: [Learn HTML/CSS](https://www.codecademy.com/learn/web)
+- Codecademy: [Learn JavaScript](https://www.codecademy.com/learn/javascript)
+- Wikibooks: [JavaScript](https://en.wikibooks.org/wiki/JavaScript)
+- Mozilla Developer Network: [CSS Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
+- Mozilla Developer Network: [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+- Mozilla Developer Network: [Truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)**
+- :cat: [JavaScript for Cats](http://jsforcats.com/)
+
+We will cover how to code visualizations in the [D3.js](https://d3js.org/) JavaScript library in class, but not how the underlying HTML, CSS, and JavaScript works.
