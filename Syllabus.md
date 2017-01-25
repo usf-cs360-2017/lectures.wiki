@@ -66,7 +66,7 @@ Assessment of these outcomes will be done by a combination of participation exer
 
 ## Weekly Schedule
 
-Please see the [[Schedule]] for the tentative course schedule, including topics and deadlines. The final exam slot  (used for final project presentations) is May 15, 2017 from 3:00pm to 5:00pm. 
+Please see the [[Schedule]] for the tentative course schedule, including topics and deadlines. The final exam slot  (used for final project presentations) is May 15, 2017 from 3:00pm to ~~5:00pm~~ 6:00pm. 
 
 ## Course Requirements
 
