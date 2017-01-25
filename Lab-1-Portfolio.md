@@ -10,6 +10,8 @@ You must take this survey on Canvas to earn participation credit, but can answer
 
 <https://usfca.instructure.com/courses/1566061/quizzes/2309709>
 
+Please complete this survey before starting on the rest of this lab.
+
 :alarm_clock: Due at 3:20pm Friday, January 27, 2017.
 
 ## Github Account
