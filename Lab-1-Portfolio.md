@@ -14,14 +14,30 @@ For this lab, create your portfolio website and submit a link in Canvas. Specifi
 
   2. Update the `README.md` file with your information. You can do this directly from the web interface.
 
-  3. Double-check your Github Pages website is accessible and submit the link in Canvas.
+  3. Double-check your Github Pages website is accessible and **submit the link in Canvas**. The link for your portfolio site will be:
 
-From this point on, you have completed the bare minimum to receive credit for this lab. However, I also suggest you do the following in-class:
+    ```
+    https://usf-cs360-2017.github.io/portfolio-username/
+    ```
 
-  - Pending
+    ...where `username` is your Github username. For example, if my Github username is `sjengle`, then my portfolio website is at:
+
+    ```
+    https://usf-cs360-2017.github.io/portfolio-sjengle/
+    ```
+
+   You can look at <https://usf-cs360-2017.github.io/portfolio-sjengle/> for an example bare-bones portfolio site.
+
+From this point on, you have completed the bare minimum to receive credit for this lab. However, I suggest you continue to improve your portfolio website after submitting. Consider using a modern framework like [Bootstrap](http://getbootstrap.com/) to make your portfolio* more professional. 
+
+<sup>*[For example, I use Bootstrap, Jekyll, and GitHub Pages for my website.](http://sjengle.cs.usfca.edu/)</sup>
 
 ## Tableau Desktop
 
-This does not need to be completed in class, but must be completed before the next lab. 
+If you have your laptop with you, please install Tableau Desktop using these instructions:
 
-  - Pending
+  - <https://piazza.com/class/iy3hxros6cr6q7?cid=6>
+
+This does not need to be completed in class, but must be completed before the next lab. There is also a free [Tableau Mobile](https://www.tableau.com/products/mobile) app for tablets and phones you may wish to install.
+
+The license provided is only active for this semester, and there are a limited number. Alternatively, you can request your own student license (free) which lasts a full year and can be renewed every year you are a student.
