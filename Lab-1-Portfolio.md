@@ -1,4 +1,4 @@
-:warning: *Do not start labs early! Lab requirements frequently change up until class time.* 
+There are many parts to this lab, and not all of it must be done for credit or in class. **To receive credit for this lab, you must submit your [Portfolio Website](#portfolio-website) link in Canvas before the end of class.**
 
 ## Github Account
 
