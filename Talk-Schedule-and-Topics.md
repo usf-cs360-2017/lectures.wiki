@@ -17,7 +17,7 @@
     <td align="right">2:20pm</td>
     <td><em>N/A</em></td>
     <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td>Arseniy <em>(Topic Pending)</em></td>
 </tr>
 
 <tr valign="top">
@@ -106,7 +106,7 @@
 <tr valign="top">
     <td align="right">2:50pm</td>
     <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td> Nyssa (<a href="http://www.dear-data.com/">Dear Data</a>)</td>
     <td><em>N/A</em></td>
 </tr>
 
