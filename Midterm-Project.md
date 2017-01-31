@@ -35,49 +35,47 @@ You can use any of the basic, time series, or multivariate visualization techniq
 
 <details>
 <summary>**Tables and Heatmaps**</summary>
-<p>Includes simple tables, [Bertin](http://www.aviz.fr/diyMatrix/)-style tables (using size/shape), and heatmaps using either Cartesian or polar coordinate systems.</p>
+Includes simple tables, <a href="http://www.aviz.fr/diyMatrix/">Bertin</a>-style tables (using size/shape), and heatmaps using either Cartesian or polar coordinate systems.
 </details>
 
 <details>
 <summary>**Bar Charts**</summary>
-<p>Includes vertical and horizontal bar charts, stacked bar charts, 100% stacked bar charts, grouped bar charts, small multiple bar charts, and histograms. Includes bar charts using either Cartesian or polar coordinate systems.</p>
+Includes vertical and horizontal bar charts, stacked bar charts, 100% stacked bar charts, grouped bar charts, small multiple bar charts, and histograms. Includes bar charts using either Cartesian or polar coordinate systems.
 </details>
 
 <details>
 <summary>**Line Charts**</summary>
-<p>Includes single line charts, multi-series line charts, small multiple line charts, and slope graphs. Includes line charts using either Cartesian or polar coordinate systems.</p>
+Includes single line charts, multi-series line charts, small multiple line charts, and slope graphs. Includes line charts using either Cartesian or polar coordinate systems.
 </details>
 
 <details>
 <summary>**Area Charts**</summary>
-<p>Includes area charts, stacked area charts, 100% stacked area charts, small multiple area charts, and streamgraphs. Includes area charts using either Cartesian or polar coordinate systems.</p>
+Includes area charts, stacked area charts, 100% stacked area charts, small multiple area charts, and streamgraphs. Includes area charts using either Cartesian or polar coordinate systems.
 </details>
 
 <details>
 <summary>**Pie Charts**</summary>
-<p>Includes pie charts, small multiple pie charts, and donut charts.</p>
-
-<p>:doughnut: *Please no donuts unless you have a good reason (there are some, like eating them).*</p>
-  </details>
+Includes pie charts, small multiple pie charts, and donut charts. <em>Please no donuts unless you have a good reason (there are some, like eating them :doughnut:).</em>
+</details>
 
 <details>
 <summary>**Scatter and Bubble Plots**</summary>
-<p>Includes scatterplots, scatterplot matrices, bubble charts, and small multiple bubble charts.</p>
+Includes scatterplots, scatterplot matrices, bubble charts, and small multiple bubble charts.
 </details>
 
 <details>
 <summary>**Parallel Coordinates**</summary>
-<p>Includes parallel coordinates using Cartesian coordinates. Also includes radar or star charts using polar coordinates (for appropriate applications only).</p>
+Includes parallel coordinates using Cartesian coordinates. Also includes radar or star charts using polar coordinates (for appropriate applications only).
 </details>
 
 <details>
 <summary>**Box Plots and Variants**</summary>
-<p>Includes box plots (or box and whisker plots), violin plots, density plots, beeswarm (or swarm) plots,  and other techniques for showing distribution. Also includes small multiple versions of these techniques.</p>
+Includes box plots (or box and whisker plots), violin plots, density plots, beeswarm (or swarm) plots,  and other techniques for showing distribution. Also includes small multiple versions of these techniques.
 </details>
 
 <details>
 <summary>**Bullet and Horizon Charts**</summary>
-<p>Includes bullet charts, small multiple bullet charts, and horizon charts. You may use the d3.horizon plugin or Cubism.js library for horizon charts.</p>
+Includes bullet charts, small multiple bullet charts, and horizon charts. You may use the d3.horizon plugin or Cubism.js library for horizon charts.
 </details>
 
 <p>The visualizations do *not* need to be interactive, but should include as much context as possible.
