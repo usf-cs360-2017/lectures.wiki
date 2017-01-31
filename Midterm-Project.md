@@ -31,7 +31,7 @@ In other words, each visualization should be able to answer a different question
 
 Groups are *highly encouraged* to include more than the minimum number of visualizations, especially if simple, small, or similar visualizations are included.
 
-You can use any of the basic, time series, or multivariate visualization techniques discussed in class. Possible visualization techniques include:
+You can use any of the basic, time series, or multivariate visualization techniques discussed in class. Possible visualization techniques include (click to expand):
 
 <details>
 <summary>**Tables and Heatmaps**</summary>
