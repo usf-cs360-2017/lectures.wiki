@@ -28,6 +28,12 @@ If your group submits their demonstration video on time, Canvas will automatical
 
 In your feedback, consider commenting on the following:
 
-- Pending
+- Is the website professional? What do you like about the website? What can be improved?
+
+- Is the dataset and any pre-processing of that data well-explained? Was there anything you found confusing?
+
+- For each individual visualization, did you find the visualization informative? What about its data density, data-ink ratio, and lie factor? Are the annotations and context useful, or is more needed? What about the aesthetics of the visualization? Make sure to comment on what you liked, and suggestions for how to change the things you did not like.
+
+- For the visualizations as a cohesive whole, did they provide different but complementary perspectives of the data? Did you learn something new? What other techniques might you suggest?
 
 :hourglass: *Spend approximately 20 to 30 minutes per video. This includes the time it takes to watch the video, and to writeup feedback regarding the video.*
