@@ -1,5 +1,7 @@
 All students must give a 10 minute talk on a topic in data visualization. The point of this assignment is to give students exposure to a broad range of visualization topics and technical presentation experience. 
 
+:memo: **[[Talk Schedule and Topics]]**
+
 ## Details
 
 Students must select a relevant data visualization topic, research that topic, prepare a talk (either a slide-based presentation, a live demonstration, or a mix between the two), and deliver that talk in class. 
