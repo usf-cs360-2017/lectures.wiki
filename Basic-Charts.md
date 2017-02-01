@@ -4,7 +4,7 @@ Pending
 
 ## D3 Examples
 
-Pending
+- [Letter Count Bar Cart (d3v4)](https://bl.ocks.org/sjengle/1e23258249638a508426470a48ff2924)
 
 ## Other Resources
 
