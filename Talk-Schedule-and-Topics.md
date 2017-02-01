@@ -22,7 +22,7 @@
 <tr valign="top">
     <td align="right">2:35pm</td>
     <td><em>Pending</em></td>
-    <td>Monica (<a href="http://flowingdata.com/2014/05/29/bars-versus-grocery-stores-around-the-world/ ">Bars v Groceries</a>)</td>
+    <td>Monica (Flowing Data <a href="http://flowingdata.com/2014/05/29/bars-versus-grocery-stores-around-the-world/">1</a>, <a href="https://www.wired.com/2013/09/data-visualization-how-far-americans-have-to-travel-to-get-groceries/">2</a>)</td>
 </tr>
 
 <tr valign="top">
