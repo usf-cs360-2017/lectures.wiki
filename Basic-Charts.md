@@ -1,6 +1,7 @@
 ## Tableau Workbooks
 
-Pending
+- [Significant Historic Events - Demographics](https://github.com/usf-cs360-2017/lectures/blob/master/Significant%20Events/Demographics.twbx)
+- [Significant Historic Events - Gender](https://github.com/usf-cs360-2017/lectures/blob/master/Significant%20Events/Gender.twbx)
 
 ## D3 Examples
 
