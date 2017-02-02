@@ -38,9 +38,26 @@ Take a screenshot of the final result and submit it in Canvas. Please only inclu
 
 The following exercises are **optional**. These exercises will *not* be graded, but will help you prepare for upcoming homework assignments and projects.
 
-### Tableau Pie Chart
+### Tableau Pie vs Slopes
+
+Choose one of the following examples to try and recreate. (I recommend you only choose one, not both.)
+
+#### Small Multiple Pie Charts
 
 Pending
+
+#### Slope Graph
+
+Try to re-create this slope graph:
+
+
+Here are a few hints on where to start:
+
+  - You can pull out a "card" that lets you select specific events to show. Click the "Show/Hide Cards" button (looks like boxes plus a bar chart) and select the "Filters" submenu and then "Event" from there. You can choose any subset of events to show.
+
+  - After assigning "Survey Rank" to color, you can right-click the color icon next to it and select "Add Quick Table Calculation..." to color by the difference in ranks. In the example above, blue lines increase in rank, and red lines decrease in rank. The stronger the color, the more dramatic the change.
+
+Since this is an optional exercise, you do *not* need to submit an image of this in Canvas.
 
 ### D3 Inverted Bars
 
