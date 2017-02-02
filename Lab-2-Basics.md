@@ -40,6 +40,8 @@ The following exercises are **optional**. These exercises will *not* be graded, 
 
 ### Tableau Pie Chart
 
+Pending
+
 ### D3 Inverted Bars
 
 Make sure you know how to take screen shots on your system, and then open the following example in BlockBuilder.org:
