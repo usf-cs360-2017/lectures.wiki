@@ -1,4 +1,22 @@
-Pending
+You will practice grading basic charts in Tableau and D3 for this lab. 
+
+## Grading
+
+You will earn a letter grade on this lab based on the following scale:
+
+- **D (+/-)**: Complete Tableau Part 1.
+
+- **C (+/-)**: Complete the previous requirements and D3 Part 1.
+
+- **B (+/-)**: Complete the previous requirements and Tableau Part 2.
+
+- **A (+/-)**: Complete the previous requirements and D3 Part 2.
+
+The teacher assistants will determine the exact point values to assign.
+
+## Submission
+
+You must [submit several image files](https://guides.instructure.com/m/4212/l/54353-how-do-i-upload-a-file-as-an-assignment-submission-in-canvas) in Canvas under the [Lab 1 Basic Charts](#) assignment. The lab requirements are due at the end of class, but submission will technically be open until 11:59pm.
 
 ## Tableau Exercises
 
@@ -68,6 +86,3 @@ Take a screenshot of the final result. You <em>can</em> submit this in Canvas, b
 
 Pending
 
-## Grading
-
-You only need to submit images for Tableau Part 1 and D3 Part 1 to earn full credit for this lab. However, you are encouraged to work on Tableau and D3 Part 2 if you have time, as they will help prepare you for future homework and projects.
