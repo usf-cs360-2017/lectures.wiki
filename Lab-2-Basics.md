@@ -1,50 +1,24 @@
 You will practice grading basic charts in Tableau and D3 for this lab. 
 
-## Grading
+## Lab Submission
 
-You will earn a letter grade on this lab based on the following scale:
+You must [submit several image files](https://guides.instructure.com/m/4212/l/54353-how-do-i-upload-a-file-as-an-assignment-submission-in-canvas) in Canvas under the [Lab 2 Basis](https://usfca.instructure.com/courses/1566061/assignments/6642174) assignment. The lab requirements are due at the end of class, but submission will technically be open until 11:59pm.
 
-- **D (+/-)**: Complete Tableau Part 1.
+## Required Exercises
 
-- **C (+/-)**: Complete the previous requirements and D3 Part 1.
+The following exercises are **required**. You must complete these to earn credit for this lab (it is graded pass/fail). 
 
-- **B (+/-)**: Complete the previous requirements and Tableau Part 2.
-
-- **A (+/-)**: Complete the previous requirements and D3 Part 2.
-
-The teacher assistants will determine the exact point values to assign.
-
-## Submission
-
-You must [submit several image files](https://guides.instructure.com/m/4212/l/54353-how-do-i-upload-a-file-as-an-assignment-submission-in-canvas) in Canvas under the [Lab 1 Basic Charts](#) assignment. The lab requirements are due at the end of class, but submission will technically be open until 11:59pm.
-
-## Tableau Exercises
+### Tableau Basic Bar
 
 Pending
 
-### Part 1
+### D3 Basic Bar
 
-Pending
-
-### Part 2
-
-Pending
-
-## D3 Exercises
-
-Both parts of this will work with the D3 "Letter Count Bar Chart (d3v4)" demo shown in class. The original example can be found at:
-
-<https://bl.ocks.org/sjengle/1e23258249638a508426470a48ff2924>
-
-Please visit the following link to modify this code in BlockBuilder.org:
+Make sure you know how to take screen shots on your system, and then open the following example in BlockBuilder.org:
 
 <http://blockbuilder.org/sjengle/1e23258249638a508426470a48ff2924>
 
-You should also know how to create a screenshot on your system.
-
-### Part 1
-
-Try to modify the code in BlockBuilder.org to recreate the following example:
+Try to modify the code to recreate the following example:
 
 <a href="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-d3-basic.png"><img src="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-d3-basic.png" width="100%"></a>
 
@@ -60,19 +34,29 @@ Specifically, you must:
 
 Take a screenshot of the final result and submit it in Canvas. Please only include the visualization itself, not the entire screen.
 
-### Part 2
+## Optional Exercises
 
-:bulb: *This part is optional. Complete the required parts first!*
+The following exercises are **optional**. These exercises will *not* be graded, but will help you prepare for upcoming homework assignments and projects.
 
-Try to modify the code in BlockBuilder.org to recreate the following example:
+### Tableau Pie Chart
+
+### D3 Inverted Bars
+
+Make sure you know how to take screen shots on your system, and then open the following example in BlockBuilder.org:
+
+<http://blockbuilder.org/sjengle/1e23258249638a508426470a48ff2924>
+
+Try to modify the code to recreate the following example:
 
 <a href="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-d3-advanced.png"><img src="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-d3-advanced.png" width="100%"></a>
 
 Specifically, you must:
 
-1. Complete the adjustments from part 1.
+1. Change the color of the bars. See `style.css` for what you must change.
 
 2. Move the text area to the lower-left corner of the SVG. This process will be similar to part 1.
+
+3. Move the y-axis to the left side. See `chart.js` for what you must change. You want to modify the margins, the axis orientation (from left to right), and change how the axis is translated.
 
 3. Move the x-axis to the top side. The process will be similar as moving the y-axis.
 
@@ -80,4 +64,4 @@ Specifically, you must:
 
 5. **Change the text in the text area to include your name.**
 
-Take a screenshot of the final result and submit it in Canvas. Please only include the visualization itself, not the entire screen.
+Since this is an optional exercise, you do *not* need to submit a screenshot of this in Canvas.
