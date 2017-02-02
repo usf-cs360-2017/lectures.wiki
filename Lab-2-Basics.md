@@ -66,7 +66,7 @@ Take a screenshot of the final result and submit it in Canvas. Please only inclu
 
 Try to modify the code in BlockBuilder.org to recreate the following example:
 
-<a href="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-d3-basic.png"><img src="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-d3-advanced.png" width="100%"></a>
+<a href="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-d3-advanced.png"><img src="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-d3-advanced.png" width="100%"></a>
 
 Specifically, you must:
 
