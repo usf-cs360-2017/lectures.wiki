@@ -26,7 +26,21 @@ You should also know how to create a screenshot on your system.
 
 ### Part 1
 
+Try to modify the code in BlockBuilder.org to recreate the following example:
+
 Pending
+
+Specifically, you must:
+
+1. Change the color of the bars. See `style.css` for what you must change.
+
+2. Move the y-axis to the left side. See `chart.js` for what you must change. You want to modify the margins, the axis orientation (from left to right), and change how the axis is translated.
+
+3. Move the text area to the upper-right corner of the SVG. (The placement does not have to be exact.)
+
+4. Change the text in the text area to include your name.  
+
+Take a screenshot of the final result. You will submit this in Canvas. (Please only include the visualization itself, not the entire screen.)
 
 ### Part 2
 
