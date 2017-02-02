@@ -56,9 +56,9 @@ Specifically, you must:
 
 3. Move the y-axis to the left side. See `chart.js` for what you must change. You want to modify the margins, the axis orientation (from left to right), and change how the axis is translated.
 
-4. Change the text in the text area to include your name.  
+4. **Change the text in the text area to include your name.**
 
-Take a screenshot of the final result. You will submit this in Canvas. (Please only include the visualization itself, not the entire screen.)
+Take a screenshot of the final result and submit it in Canvas. Please only include the visualization itself, not the entire screen.
 
 ### Part 2
 
@@ -78,11 +78,6 @@ Specifically, you must:
 
 4. Change the bars to start from the top of the SVG and grow downwards (i.e. bars pointing down instead of up). In `chart.js`, you will need to modify the scale and everywhere the `y` and `height` attributes are set for the bars. (Do not forget about where the bars are updated when the text area is changed.)
 
-5. Change the text in the text area to include your name.  
+5. **Change the text in the text area to include your name.**
 
-Take a screenshot of the final result. You <em>can</em> submit this in Canvas, but it will not affect your grade. 
-
-## Submission
-
-Pending
-
+Take a screenshot of the final result and submit it in Canvas. Please only include the visualization itself, not the entire screen.
