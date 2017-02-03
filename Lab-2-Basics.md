@@ -1,5 +1,7 @@
 You will practice grading basic charts in Tableau and D3 for this lab. 
 
+:rotating_light: **If you have not yet finished the [[Midterm Groups]] assignment in Canvas, please do so ASAP. It is due at 2pm on Monday!**
+
 ## Lab Submission
 
 You must [submit several image files](https://guides.instructure.com/m/4212/l/54353-how-do-i-upload-a-file-as-an-assignment-submission-in-canvas) in Canvas under the [Lab 2 Basis](https://usfca.instructure.com/courses/1566061/assignments/6642174) assignment. The lab requirements are due at the end of class, but submission will technically be open until 11:59pm.
