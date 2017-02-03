@@ -28,7 +28,8 @@
 <tr valign="top">
     <td align="right">2:50pm</td>
     <td><em>Pending</em></td>
-    <td>Sherry (Pending)</td>
+    <td>Sherry (<a href="https://en.wikipedia.org/wiki/Chernoff_face
+">Chernoff Faces</a>)</td>
 </tr>
 
 <tr valign="top">
