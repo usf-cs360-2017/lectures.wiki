@@ -15,8 +15,8 @@
 
 <tr valign="top">
     <td align="right">2:20pm</td>
-    <td><em>Pending</em></td>
-    <td>Arseniy <em>(Topic Pending)</em></td>
+    <td>Marilyn (Pending)</td>
+    <td>Arseniy (Pending)</td>
 </tr>
 
 <tr valign="top">
@@ -28,13 +28,13 @@
 <tr valign="top">
     <td align="right">2:50pm</td>
     <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td>Sherry (Pending)</td>
 </tr>
 
 <tr valign="top">
     <td align="right">3:05pm</td>
     <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td>Miguel (Pending)</td>
 </tr>
 
 <tr><td colspan="4">&nbsp;</td></tr>
@@ -49,9 +49,9 @@
 
 <tr valign="top">
     <td align="right">2:20pm</td>
+    <td>Lance (Data Sonification)</td>
     <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td>Lan (Pending)</td>
 </tr>
 
 <tr valign="top">
@@ -64,7 +64,7 @@
 <tr valign="top">
     <td align="right">2:50pm</td>
     <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td>Marbo (Pending)</td>
     <td><em>Pending</em></td>
 </tr>
 
