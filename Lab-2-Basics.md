@@ -38,18 +38,11 @@ Take a screenshot of the final result and submit it in Canvas. Please only inclu
 
 The following exercises are **optional**. These exercises will *not* be graded, but will help you prepare for upcoming homework assignments and projects.
 
-### Tableau Pie vs Slopes
-
-Choose one of the following examples to try and recreate. (I recommend you only choose one, not both.)
-
-#### Small Multiple Pie Charts
-
-Pending
-
-#### Slope Graph
+### Tableau Slopes Graph
 
 Try to re-create this slope graph:
 
+<a href="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-tableau-slope.png"><img src="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-tableau-slope.png" width="100%"></a>
 
 Here are a few hints on where to start:
 
