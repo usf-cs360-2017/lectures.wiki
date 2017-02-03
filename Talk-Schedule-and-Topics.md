@@ -21,13 +21,13 @@
 
 <tr valign="top">
     <td align="right">2:35pm</td>
-    <td><em>Pending</em></td>
+    <td>Elia (<a href="http://kimalbrecht.com/project/cosmic-web/">Cosmic Web</a>, <a href="http://www.nature.com/articles/srep00196#results">Flavor Network</a>)</td>
     <td>Monica (<a href="http://flowingdata.com/2014/05/29/bars-versus-grocery-stores-around-the-world/">Bars vs Groceries</a>, <a href="https://www.wired.com/2013/09/data-visualization-how-far-americans-have-to-travel-to-get-groceries/">Food Deserts</a>)</td>
 </tr>
 
 <tr valign="top">
     <td align="right">2:50pm</td>
-    <td><em>Pending</em></td>
+    <td>Kanika (<a href="http://synchronousobjects.osu.edu/content.html">Synchronous Objects</a>)</td>
     <td>Sherry (<a href="https://en.wikipedia.org/wiki/Chernoff_face
 ">Chernoff Faces</a>)</td>
 </tr>
