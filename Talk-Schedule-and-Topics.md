@@ -15,7 +15,7 @@
 
 <tr valign="top">
     <td align="right">2:20pm</td>
-    <td>Marilyn (Pending)</td>
+    <td>Marilyn (<a href="http://networkeffect.io/">Network Effect</a>)</td>
     <td>Arseniy (Pending)</td>
 </tr>
 
