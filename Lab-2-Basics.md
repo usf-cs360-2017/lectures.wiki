@@ -10,7 +10,27 @@ The following exercises are **required**. You must complete these to earn credit
 
 ### Tableau Basic Bar
 
-Pending
+Download the following dataset and load it into Tableau:
+
+[Download CSV](https://usf-cs360-2017.github.io/lectures/Labs/basics/overvall.csv) ([Preview CSV](../blob/master/Labs/basics/overall.csv))
+
+Using that data, try to recreate one of the following examples in Tableau (not both):
+
+<details><summary><b>Example 1 (Small Multiple Bars)</b></summary><a href="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-tableau-multiples-bars.png"><img src="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-tableau-multiples-bars.png" width="100%"></a></details>
+
+<details><summary><b>Example 2 (Grouped Bars)</b></summary><a href="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-tableau-grouped-bar.png"><img src="https://usf-cs360-2017.github.io/lectures/Labs/basics/lab-tableau-grouped-bar.png" width="100%"></a></details>
+
+Specifically, you have to:
+
+1. Decide on at least 10 events to focus on.
+
+2. Encode the length of those bars using "Percent". You can decide on the orientation of the bars, how you want to sort, whether (and how) to use color, and whether (and how) to label the bars.
+
+3. Decide on the other non-data related elements in your visualization. Where do you want tick marks? How often? What should the grid look like? Do you want to use a different font, font sizes, or font colors? Try to make it personal, but make sure the end result is still informative and not distracting.
+
+5. **Change the title to include your name.**
+
+Submit an image of your visualization in Canvas. You can either export the worksheet (Worksheet » Export » Image...) or [create a dashboard](http://onlinehelp.tableau.com/current/pro/desktop/en-us/dashboards_create.html) and then export an image. The dashboard option lets you decide the exact output dimensions, and placement of titles, legends, and so on.
 
 ### D3 Basic Bar
 
