@@ -12,7 +12,7 @@ The following exercises are **required**. You must complete these to earn credit
 
 Download the following dataset and load it into Tableau:
 
-[Download CSV](https://usf-cs360-2017.github.io/lectures/Labs/basics/overvall.csv) ([Preview CSV](../blob/master/Labs/basics/overall.csv))
+[Download CSV](https://usf-cs360-2017.github.io/lectures/Labs/basics/overall.csv) ([Preview CSV](../blob/master/Labs/basics/overall.csv))
 
 Using that data, try to recreate one of the following examples in Tableau (not both):
 
