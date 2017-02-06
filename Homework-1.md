@@ -94,15 +94,27 @@ I recommend you use the Dashboards feature in Tableau to make sure your images w
 
 ### C-Level Functionality
 
-Pending
+Implement one of your Tableau prototypes in D3. Specifically:
+
+- [ ] Use the same visualization technique and data as one of your Tableau visualizations. (Required)
+
+- [ ] Try to match as much of the design as possible. This includes colors, grid lines, tick labels, sort order, and so on. (Ideal)
+
+- [ ] Include any captions, titles, and legends in your D3 visualization that were in your Tableau prototype. (Optional)
+
+Make sure your SVG is no larger than 960 by 500 pixels in size.
+
+You only have to complete the required functionality to satisfy this grade level requirements, but must meet the optional requirements before moving on to the next grade level.
 
 ### B-Level Functionality
 
-Pending
+The same requirements as the C-Level functionality, except for a second Tableau prototype.
+
+You only have to complete the required functionality to satisfy this grade level requirements, but must meet the optional requirements before moving on to the next grade level.
 
 ### A-Level Functionality
 
-Pending
+The same requirements as the B-Level functionality, except for a third Tableau prototype.
 
 ## Hints
 
