@@ -31,7 +31,7 @@ The teacher assistants have leeway to assign a + or - grade depending on how wel
 
 Click the GitHub Classroom link below to create a private GitHub repository for this homework within the `usf-cs360-2017` organization:
 
-:link: PENDING
+:link: <https://classroom.github.com/assignment-invitations/c5177dd9dc1600c4cc838178b930ad58>
 
 You must use this repository and GitHub pages to host your visualizations on the web, and submit a link to your GitHub pages website in Canvas at:
 
