@@ -52,12 +52,12 @@
     <td align="right">2:20pm</td>
     <td>Lance (Data Sonification)</td>
     <td><em>Pending</em></td>
-    <td>Lan (<a href="https://blog.data.gov.sg/how-we-caught-the-circle-line-rogue-train-with-data-79405c86ab6a#.1rho37662">Circle Line Train</a>)</td>
+    <td>Lan (<a href="https://blog.data.gov.sg/how-we-caught-the-circle-line-rogue-train-with-data-79405c86ab6a">Circle Line Train</a>)</td>
 </tr>
 
 <tr valign="top">
     <td align="right">2:35pm</td>
-    <td><em>Pending</em></td>
+    <td>Gilbert (<a href="https://medium.com/@uwdata/surprise-maps-showing-the-unexpected-e92b67398865">Surprise Maps</a>)</td>
     <td>Kaishvi (<a href="http://poly-graph.co/">Polygraph</a>)</td>
     <td><em>Pending</em></td>
 </tr>
