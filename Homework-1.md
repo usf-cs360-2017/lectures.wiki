@@ -1,10 +1,14 @@
 # Basic Charts
 
-For this homework assignment, you must visualize the SFPD incidents dataset using various basic visualization techniques using D3.js.
+For this homework assignment, you must visualize the SFPD incidents dataset using various basic visualization techniques using Tableau and D3.js.
 
 ## Dataset
 
-Pending
+You will visualize the "SFPD Incidents" datasets for the entire month of December 2016. It can be downloaded at: 
+
+<https://data.sfgov.org/Public-Safety/SFPD-Incidents-December-2016/mrx7-9t8b>
+
+It includes 8 columns and 12,609 rows. It is a fairly large dataset, but you'll focus on only parts of it in your visualizations. 
 
 ## Grade Breakdown
 
@@ -75,11 +79,12 @@ Prototype basic visualizations of the dataset using Tableau. Specifically:
   - Encode data using points (includes a scatter plot).
   - Encode data using bars (includes horizontal bars, vertical bars, stacked bars, grouped bars, small multiple bars, and histograms).
   - Encode data using lines (includes line, multi-series lines, small multiple lines, and slope graphs).
-  - Encode data using area (includes area, stacked area, small multiple areas, and pie charts).
+  - Encode data using area (includes area, stacked area, small multiple areas).
+  - Encode data using heatmaps or pie charts.
 
   You are welcome to try both a stacked bar and grouped bar, but these do not count as two different encodings in the list above.  
 
-- [ ] Use at least **two different perspectives** of the data. This means you are looking at different parts of the dataset. PENDING.
+- [ ] Use at least **two different perspectives** of the data. This means you are looking at different parts of the dataset. For example, try grouping by weekday for one visualization and category in another.
 
 - [ ] For each visualization, **include a caption** that includes your name, and a brief summary of what you can learn about the data using this visualization.
 
