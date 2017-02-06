@@ -6,7 +6,12 @@ For this homework assignment, you must visualize the ????? dataset using various
 
 The grade for this homework will be broken down as follows:
 
-Pending
+| Letter | Requirement |
+|:------:|:------------|
+| D | Prototype 3 visualizations in Tableau. |
+| C | Implement one of your Tableau visualizations in D3. |
+| B | Implement two of your Tableau visualizations in D3. |
+| A | Implement three of your Tableau visualizations in D3. |
 
 The teacher assistants have leeway to assign a + or - grade depending on how well you completed the required functionality and whether you properly submitted your assignment. For example, if you complete B-level functionality, the TAs will determine whether you earned a B-, B, or B+ letter grade.
 
@@ -42,7 +47,6 @@ Your feedback must be professional and constructive. Here are some general guide
 
     > "I really liked your diverging color scale for the values. It helped me find the maximum and minimum values more quickly, and the results were a little surprising."
 
-
     > "I found the annotations on the first visualization easy to read and understand, without being distracting from the data. Where did you find that font?"
 
   - If there is something you do not like about the visualization, be specific about why you did not like it and provide an example of what else the person could try. For example:
@@ -53,13 +57,31 @@ Keep in mind the [[student code of conduct|Syllabus#student-conduct]] that you m
 
 ## Detailed Requirements
 
-Create one SVG per visualization. Each SVG should be no more than 960 by 500 pixels. You can decide whether to place multiple SVGs on the same webpage, or link to separate webpages each with a single visualization.
+Create one image (or SVG) per visualization. Each image should be no more than 960 by 500 pixels. You can decide whether to place multiple images on the same webpage, or link to separate webpages each with a single visualization.
 
 See below for the detailed requirements for each letter grade level.
 
 ### D-Level Functionality
 
-Pending
+Prototype basic visualizations of the dataset using Tableau. Specifically:
+
+- [ ] Create at least **three different visualizations**. (You should have three different sheets in Tableau, and export three different images from Tableau to include on your website.)
+
+- [ ] Use at least **two different encodings** from the following list: 
+  - Encode data using points (includes a scatter plot).
+  - Encode data using bars (includes horizontal bars, vertical bars, stacked bars, grouped bars, small multiple bars, and histograms).
+  - Encode data using lines (includes line, multi-series lines, small multiple lines, and slope graphs).
+  - Encode data using area (includes area, stacked area, small multiple areas, and pie charts).
+
+  You are welcome to try both a stacked bar and grouped bar, but these do not count as two different encodings in the list above.  
+
+- [ ] Use at least **two different perspectives** of the data. This means you are looking at different parts of the dataset. PENDING.
+
+- [ ] For each visualization, **include a caption** that includes your name, and a brief summary of what you can learn about the data using this visualization.
+
+Export your Tableau visualizations as static images and include them on your homework submission website under the "Prototypes" heading. 
+
+I recommend you use the Dashboards feature in Tableau to make sure your images will fit within 960 by 500 pixels and the legend and caption are clearly visible.
 
 ### C-Level Functionality
 
