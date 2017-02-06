@@ -43,25 +43,7 @@ See Canvas for the homework deadline. Please make sure you submit a link to your
 
 ## Feedback
 
-After the homework submission deadline, Canvas will automatically assign you 3  submissions to provide peer feedback. Your feedback is due THAT week, so make sure you have one hour of time between the Monday and Friday of the homework deadline.
-
-See the "[How do I submit a peer review to an assignment](https://guides.instructure.com/m/4212/l/54363-how-do-i-submit-a-peer-review-to-an-assignment)" Canvas guide for details.
-
-Your feedback must be professional and constructive. Here are some general guidelines:
-
-  - Write substantive comments. Aim for 3 to 5 sentences per visualization and 20 minutes per assignment at a minimum. For example, "Good job!" alone does <em>not</em> qualify.
-
-  - If there is something you like about the visualization, be specific about why you liked it (for example, did it help you learn something) and use appropriate visualization terminology. For example:
-
-    > "I really liked your diverging color scale for the values. It helped me find the maximum and minimum values more quickly, and the results were a little surprising."
-
-    > "I found the annotations on the first visualization easy to read and understand, without being distracting from the data. Where did you find that font?"
-
-  - If there is something you do not like about the visualization, be specific about why you did not like it and provide an example of what else the person could try. For example:
-
-    > "I do not personally care for the color choice on the second visualization&mdash;it is hard to tell the difference between <var>a</var> and <var>b</var> and color <var>c</var> seems way more prominent than the others. Did you consider using <var>x</var> from colorbrewer2.org instead and making the annotations lighter gray?"
-
-Keep in mind the [[student code of conduct|Syllabus#student-conduct]] that you must adhere to in this (and all USF) classes.
+After the homework submission deadline, Canvas will automatically assign you 3  submissions to provide peer feedback. Your feedback is due THAT week, so make sure you have one hour of time between the Monday and Friday of the homework deadline. See the [[Homework]] page for details.
 
 ## Detailed Requirements
 
