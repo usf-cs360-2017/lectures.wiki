@@ -124,4 +124,6 @@ The same requirements as the B-Level functionality, except for a third Tableau p
 
 - Keep in mind that showing data grouped by district may be misleading, since the districts do not have equal populations or areas. (I was not able to find population numbers or number or police officers per district/station.) It is still interesting to see, but you cannot conclude crime is more or less likely in one district versus the other without knowing more ground truth.
 
+- The visualization should be your unique take on the dataset. However, there are a *lot* of D3 examples on the web that you are welcome to reference. Just be sure to properly cite your references and avoid copying/pasting large chunks of code without attribution. 
+
 - DO NOT VISUALIZE THIS ON A MAP. We'll get to map visualizations later.
