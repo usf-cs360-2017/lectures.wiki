@@ -34,7 +34,7 @@
 
 <tr valign="top">
     <td align="right">3:05pm</td>
-    <td><em>Pending</em></td>
+    <td>Gordon (Pending)</td>
     <td>Miguel (Pending)</td>
 </tr>
 
