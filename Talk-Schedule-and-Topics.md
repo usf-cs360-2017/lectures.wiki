@@ -95,7 +95,7 @@
 <tr valign="top">
     <td align="right">2:35pm</td>
     <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td>Jordan (Pending)</td>
 </tr>
 
 <tr valign="top">
