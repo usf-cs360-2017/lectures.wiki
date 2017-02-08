@@ -4,9 +4,16 @@
 
 ### D3 Examples
 
+#### Temperature Multi-Series Line Chart
+
 - [Multi-Series Line Chart (Original)](https://bl.ocks.org/mbostock/3884955)
 - [Multi-Series Line Chart (BlockBuilder)](http://blockbuilder.org/mbostock/3884955)
 - [Multi-Series Line Chart (Commented)](http://blockbuilder.org/sjengle/478b85594bb048574826be43f7eeac9b)
+
+#### SF Monthly Property Crime Heatmap
+
+- [Property Crime Heatmap (Block)](https://bl.ocks.org/sjengle/24aa9dc777bfc295a9e7)
+- [Property Crime Heatmap (BlockBuilder)](https://blockbuilder.org/sjengle/24aa9dc777bfc295a9e7)
 
 ### Other Resources
 
