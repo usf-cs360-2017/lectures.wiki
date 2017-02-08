@@ -6,7 +6,7 @@
 
 - [Multi-Series Line Chart (Original)](https://bl.ocks.org/mbostock/3884955)
 - [Multi-Series Line Chart (BlockBuilder)](http://blockbuilder.org/mbostock/3884955)
-- [Multi-Series Line Chart (Commented)](#)
+- [Multi-Series Line Chart (Commented)](http://blockbuilder.org/sjengle/478b85594bb048574826be43f7eeac9b)
 
 ### Other Resources
 
