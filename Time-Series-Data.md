@@ -1,6 +1,10 @@
+### Lecture Slides
+
+- [Time Series](../blob/master/Time%20Series/Time%20Series%20Visualization.pdf)
+
 ### Tableau Workbooks
 
-- Pending
+- [Lung Disease](../blob/master/Time%20Series/Lung%20Disease.twbx)
 
 ### D3 Examples
 
