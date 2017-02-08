@@ -72,8 +72,8 @@
 <tr valign="top">
     <td align="right">3:05pm</td>
     <td>David (<a href="http://guns.periscopic.com/?year=2013">Gun Deaths</a>)</td>
-    <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td>Chun (Pending)</td>
+    <td>Michael (Pending)</td>
 </tr>
 
 <tr><td colspan="4">&nbsp;</td></tr>
