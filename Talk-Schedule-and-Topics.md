@@ -34,7 +34,7 @@
 
 <tr valign="top">
     <td align="right">3:05pm</td>
-    <td>Gordon (Pending)</td>
+    <td>Gordon (<a href="http://ncase.me/polygons/">Parable of the Polygons</a>)</td>
     <td>Miguel (Pending)</td>
 </tr>
 
