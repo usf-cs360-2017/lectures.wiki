@@ -59,21 +59,21 @@
     <td align="right">2:35pm</td>
     <td>Gilbert (<a href="https://medium.com/@uwdata/surprise-maps-showing-the-unexpected-e92b67398865">Surprise Maps</a>)</td>
     <td>Kaishvi (<a href="http://poly-graph.co/">Polygraph</a>)</td>
-    <td><em>Pending</em></td>
+    <td>Michael (Pending)</td>
 </tr>
 
 <tr valign="top">
     <td align="right">2:50pm</td>
     <td>Mohamed (Pending)</td>
     <td>Marbo (Pending)</td>
-    <td><em>Pending</em></td>
+    <td>Brian (Pending)</td>
 </tr>
 
 <tr valign="top">
     <td align="right">3:05pm</td>
     <td>David (<a href="http://guns.periscopic.com/?year=2013">Gun Deaths</a>)</td>
     <td>Chun (Pending)</td>
-    <td>Michael (Pending)</td>
+    <td>Denali (Pending)</td>
 </tr>
 
 <tr><td colspan="4">&nbsp;</td></tr>
@@ -106,8 +106,8 @@
 
 <tr valign="top">
     <td align="right">3:05pm</td>
-    <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td>John (Pending)</td>
+    <td>Saman (Pending)</td>
 </tr>
 
 <tr><td colspan="4">&nbsp;</td></tr>
@@ -122,7 +122,7 @@
 
 <tr valign="top">
     <td align="right">2:20pm</td>
-    <td><em>Pending</em></td>
+    <td>Chezka (Pending)</td>
 </tr>
 
 <tr valign="top">
