@@ -1,4 +1,4 @@
-You will practice creating time series visualizations in D3 for this lab.
+You will practice creating time series visualizations in D3 for this lab. You must use D3 version 4 for this lab.
 
 :rotating_light: If you have not yet signed up for a [[Data Vis Talks]] timeslot in Canvas, please do so ASAP. It is due TODAY 2/10 at 11:59pm!
 
@@ -27,6 +27,8 @@ Specifically, this requires you to do the following:
 - Fix the rotation of the axis label.
 
 - Change the color of the line labels to the color of the associated line.
+
+- Change how the lines are drawn so that they are straight segments instead of curves.
 
 - *Optional:* Adjust the line labels so "New York" and "San Francisco" are not overlapping. 
 
@@ -58,7 +60,23 @@ Pending
 
 Specifically, this requires you to do the following:
 
-- Pending
+- Add circle marks to each point in the lines.
+
+  :bulb: *To do this, you'll need a new `selectAll()`, `data()`, and `enter()` code segment so that for each city, you can create a circle for each temperature value. Something like:*
+
+  ```javascript
+  var marks = city.append("g")
+    .selectAll("circle")
+    .data( ???? ) // fill in
+    .enter();
+
+  marks.append("circle")
+    ...           // fill in
+  ```
+
+- *Optional:* Color the circles the same color as the lines.
+
+  :bulb: *This can be tricky, because by the time you append each [`<circle>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/circle) element, you no longer have access to the city name. You need to apply the `fill` style to all circles for that line before you append the `<circle>` elements...*
 
 Do not move on until you complete the required *and* optional requirements above.
 
@@ -70,6 +88,14 @@ Pending
 
 Specifically, this requires you to do the following:
 
-- Pending
+- Save the minimum and maximum temperature values as separate variables (this will make the other two requirements easier).
+
+- Adjust the y-axis to pad the domain by 5 degrees.
+
+  :bulb: *To do this, you can just subtract 5 degrees from the min value and add 5 degrees to the max temperature value when you set the domain.*
+
+- Label the minimum and maximum values in the visualization with as little hard-coding as possible.
+
+  :bulb: *To do this, you might want to [`filter()`](https://github.com/d3/d3-selection#selection_filter) the `marks` selection you made for the circle marks such that you only keep the min and max data points. Then, only append text labels for those points. You might need to tweak the `dy` attribute in a similar way you had to for the line labels earlier.*
 
 If you make it this far, then you are complete with the lab and may leave early.
