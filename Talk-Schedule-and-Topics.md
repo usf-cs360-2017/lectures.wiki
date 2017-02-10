@@ -51,7 +51,7 @@
 <tr valign="top">
     <td align="right">2:20pm</td>
     <td>Lance (Data Sonification)</td>
-    <td><em>Pending</em></td>
+    <td>Sean (Pending)</td>
     <td>Lan (<a href="https://blog.data.gov.sg/how-we-caught-the-circle-line-rogue-train-with-data-79405c86ab6a">Circle Line Train</a>)</td>
 </tr>
 
