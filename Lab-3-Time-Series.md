@@ -22,11 +22,15 @@ Pending
 
 Specifically, this requires you to do the following:
 
-- Swap the line labels and y-axis such that the line labels are located on the left side and the y-axis is located on the right side.
+- Swap the line labels and y-axis such that the line labels are located on the left side and the y-axis is located on the right side. 
+
+- Fix the rotation of the axis label.
 
 - Change the color of the line labels to the color of the associated line.
 
-- *Optional:* Adjust the line labels so "New York" and "San Francisco" are not overlapping. You can do this by adjusting the `dy` attribute of the [`<text>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/text) element based on the city name. (I suggest `1em` for San Francisco and `0.35em` for all other cities.)
+- *Optional:* Adjust the line labels so "New York" and "San Francisco" are not overlapping. 
+
+  :bulb: *You can do this by adjusting the `dy` attribute of the [`<text>`](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/text) element based on the city name. (I suggest `1em` for San Francisco and `0.35em` for all other cities.)*
 
 Do not move on until you complete the required *and* optional requirements above.
 
@@ -38,7 +42,11 @@ Pending
 
 Specifically, this requires you to do the following:
 
-- 
+- Change the tick labels to read `20°`, `25°`, and so on (including the degree `°` symbol). 
+
+  :bulb: *You can do this by setting the [`tickFormat`](https://github.com/d3/d3-axis#axis_tickFormat) of your y-axis to a function that appends the degree `°` symbol to each label.*
+
+- Change the axis label to "Fahrenheit" and make sure it is properly rotated.
 
 Do not move on until you complete the required *and* optional requirements above.
 
