@@ -72,7 +72,7 @@
 <tr valign="top">
     <td align="right">3:05pm</td>
     <td>David (<a href="http://guns.periscopic.com/?year=2013">Gun Deaths</a>)</td>
-    <td>Chun (Pending)</td>
+    <td>Charles (Pending)</td>
     <td>Denali (Pending)</td>
 </tr>
 
