@@ -18,7 +18,7 @@ If you login to GitHub, you can save your modifications in BlockBuilder (helps p
 
 You will receive 7/10 points if you are able to recreate the following image:
 
-Pending
+<a href="https://github.com/usf-cs360-2017/lectures/tree/master/Labs/timeseries"><img src="https://usf-cs360-2017.github.io/lectures/Labs/timeseries/part1-swapyaxis.png" width="100%"></a>
 
 Specifically, this requires you to do the following:
 
@@ -36,11 +36,13 @@ Specifically, this requires you to do the following:
 
 Do not move on until you complete the required *and* optional requirements above.
 
+*Note: You do not need to change the background colors---they are modified above just to make it more clear where the axis lines are located.*
+
 ### Level 2 Functionality
 
 You will receive 8/10 points if you are able to recreate the following image:
 
-Pending
+<a href="https://github.com/usf-cs360-2017/lectures/tree/master/Labs/timeseries"><img src="https://usf-cs360-2017.github.io/lectures/Labs/timeseries/part2-tickformat.png" width="100%"></a>
 
 Specifically, this requires you to do the following:
 
@@ -56,7 +58,7 @@ Do not move on until you complete the required *and* optional requirements above
 
 You will receive 9/10 points if you are able to recreate the following image:
 
-Pending
+<a href="https://github.com/usf-cs360-2017/lectures/tree/master/Labs/timeseries"><img src="https://usf-cs360-2017.github.io/lectures/Labs/timeseries/part3-linemarks.png" width="100%"></a>
 
 Specifically, this requires you to do the following:
 
@@ -84,7 +86,7 @@ Do not move on until you complete the required *and* optional requirements above
 
 You will receive 10/10 points if you are able to recreate the following image:
 
-Pending
+<a href="https://github.com/usf-cs360-2017/lectures/tree/master/Labs/timeseries"><img src="https://usf-cs360-2017.github.io/lectures/Labs/timeseries/part4-minmax.png" width="100%"></a>
 
 Specifically, this requires you to do the following:
 
