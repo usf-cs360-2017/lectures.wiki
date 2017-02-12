@@ -88,7 +88,7 @@
 
 <tr valign="top">
     <td align="right">2:20pm</td>
-    <td>Jay (Pending)</td>
+    <td>Jay (<a href="https://datausa.io/profile/geo/san-francisco-ca/">Data USA: SF</a>)</td>
     <td>Mathew (Pending)</td>
 </tr>
 
