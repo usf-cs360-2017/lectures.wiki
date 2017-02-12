@@ -88,19 +88,19 @@
 
 <tr valign="top">
     <td align="right">2:20pm</td>
-    <td><em>Pending</em></td>
-    <td><em>Pending</em></td>
+    <td>Jay (Pending)</td>
+    <td>Mathew (Pending)</td>
 </tr>
 
 <tr valign="top">
     <td align="right">2:35pm</td>
-    <td><em>Pending</em></td>
+    <td>Joseph (Pending)</td>
     <td>Jordan (Pending)</td>
 </tr>
 
 <tr valign="top">
     <td align="right">2:50pm</td>
-    <td><em>Pending</em></td>
+    <td>Vincent (Pending)</td>
     <td> Nyssa (<a href="http://www.dear-data.com/">Dear Data</a>)</td>
 </tr>
 
@@ -127,17 +127,17 @@
 
 <tr valign="top">
     <td align="right">2:35pm</td>
-    <td><em>Pending</em></td>
+    <td>Shouvik (Pending)</td>
 </tr>
 
 <tr valign="top">
     <td align="right">2:50pm</td>
-    <td><em>Pending</em></td>
+    <td>Yuanyuan (Pending)</td>
 </tr>
 
 <tr valign="top">
     <td align="right">3:05pm</td>
-    <td><em>Pending</em></td>
+    <td>Hume (Pending)</td>
 </tr>
 
 <tr><td colspan="4">&nbsp;</td></tr>
