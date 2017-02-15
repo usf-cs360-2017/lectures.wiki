@@ -10,7 +10,8 @@ Pending
 
 Here are the examples shown in class (or examples we ran out of time for):
 
-- Pending
+- Property Crime Heatmap [(Block)](https://bl.ocks.org/sjengle/24aa9dc777bfc295a9e7) [(BlockBuilder)](https://blockbuilder.org/sjengle/24aa9dc777bfc295a9e7)
+
 
 ## Other Resources
 
