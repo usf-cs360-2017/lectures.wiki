@@ -16,7 +16,7 @@ Using whichever tool you prefer, download the data and filter for these conditio
 
   :bulb: How many columns you should select depends on the technique you decide to implement.
 
-I recommend you also perform some grouping on the `tier_names` column to reduce the number of categories to a manageable amount.
+If you plan to encode the `tier_names` using color, I recommend you perform some grouping to reduce the number of categories to a manageable amount.
 
 ## Grade Breakdown
 
