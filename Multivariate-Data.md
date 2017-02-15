@@ -1,0 +1,23 @@
+## Lecture Slides
+
+Pending
+
+## Tableau Workbooks
+
+Pending
+
+## D3 Examples
+
+Here are the examples shown in class (or examples we ran out of time for):
+
+- Pending
+
+## Other Resources
+
+Here are some other examples from [bl.ocks.org/mbostock/](https://bl.ocks.org/mbostock/), but they have not been updated for D3 version 4 yet:
+
+- [Parallel Coordinates](https://bl.ocks.org/mbostock/7586334)
+- [Scatterplot Matrix](https://bl.ocks.org/mbostock/3213173)
+- [Heatmap](http://bl.ocks.org/mbostock/3202354)
+- [Small Multiples](https://bl.ocks.org/mbostock/1157787)
+
