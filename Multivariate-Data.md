@@ -10,6 +10,7 @@ Pending
 
 Here are the examples shown in class (or examples we ran out of time for):
 
+- Mobility Bubble Chart [(Block)](http://bl.ocks.org/sjengle/7d9734b2b3b2cfd1e6f5a5cadc0f06d5) [(BlockBuilder)](http://blockbuilder.org/sjengle/7d9734b2b3b2cfd1e6f5a5cadc0f06d5)
 - Property Crime Heatmap [(Block)](https://bl.ocks.org/sjengle/24aa9dc777bfc295a9e7) [(BlockBuilder)](https://blockbuilder.org/sjengle/24aa9dc777bfc295a9e7)
 
 
