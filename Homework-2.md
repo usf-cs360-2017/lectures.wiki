@@ -74,7 +74,11 @@ Pending
 
 ### B-Level Functionality
 
-Pending
+To earn a B-level (B-, B, B+) grade, you must visualize all the rows and 5 to 8 columns using a normalized heatmap. Each row in the heatmap should represent a row in your data subset.
+
+Since each column represents numbers on different scales, you need to normalize each column prior to visualizing using the "Rescaling" method from the [Feature_scaling](https://en.wikipedia.org/wiki/Feature_scaling) wikipedia page. You should do this before importing the data into Tableau or D3. You can use any language or application you prefer for the data processing.
+
+Prototype your heatmap in Tableau, and then implement it in D3. The two do not need to be exactly the same. Consider how to sort the rows and columns, how to add legends and annotations (especially for normalized data), and what type of color scale to use.  
 
 ### A-Level Functionality
 
