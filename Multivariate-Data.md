@@ -1,10 +1,10 @@
 ## Lecture Slides
 
-Pending
+- [Multivariate Data Visualization](../blob/master/Multivariate/Multivariate%20Data%20Visualization.pdf)
 
 ## Tableau Workbooks
 
-Pending
+- [Mobility in California Universities](../blob/master/Multivariate/CA%20Mobility.twbx)
 
 ## D3 Examples
 
