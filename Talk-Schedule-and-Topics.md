@@ -15,7 +15,7 @@
 
 <tr valign="top">
     <td align="right">2:20pm</td>
-    <td>Marilyn (<a href="http://networkeffect.io/">Network Effect</a>)</td>
+    <td>Marilyn (<a href="https://pudding.cool/2017/02/new-slang/">New Slang</a>)</td>
     <td>Arseniy (Pending)</td>
 </tr>
 
