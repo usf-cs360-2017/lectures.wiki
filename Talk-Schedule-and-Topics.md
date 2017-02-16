@@ -28,8 +28,7 @@
 <tr valign="top">
     <td align="right">2:50pm</td>
     <td>Kanika (<a href="http://synchronousobjects.osu.edu/content.html">Synchronous Objects</a>)</td>
-    <td>Sherry (<a href="https://en.wikipedia.org/wiki/Chernoff_face
-">Chernoff Faces</a>)</td>
+    <td>Sherry (<a href="https://en.wikipedia.org/wiki/Chernoff_face">Chernoff Faces</a>)</td>
 </tr>
 
 <tr valign="top">
@@ -59,7 +58,7 @@
     <td align="right">2:35pm</td>
     <td>Gilbert (<a href="https://medium.com/@uwdata/surprise-maps-showing-the-unexpected-e92b67398865">Surprise Maps</a>)</td>
     <td>Kaishvi (<a href="http://poly-graph.co/">Polygraph</a>)</td>
-    <td>Michael (Pending)</td>
+    <td>Michael (<a href="https://www.virtualitics.com/">Virtualitics</a>)</td>
 </tr>
 
 <tr valign="top">
