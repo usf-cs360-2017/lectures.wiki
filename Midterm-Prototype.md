@@ -4,9 +4,7 @@ Each group must submit a prototype of their midterm projects. This assignment ha
 
 Decide as a group the subset of data to focus on. See the [[Midterm Project]] page for details on the dataset. 
 
-Pending.
-
-Your data should load without issues in Tableau. If not, consider trying to reduce the size by aggregating or filtering the data further.
+You should create a SINGLE dataset to use in Tableau for all group members. This dataset should load without issues in Tableau. If not, consider trying to reduce the size by aggregating or filtering the data further. You will be able to generate specific subsets for each visualization in D3 for the full project later.
 
 ## Prototypes
 
