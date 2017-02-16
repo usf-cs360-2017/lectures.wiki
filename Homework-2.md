@@ -56,11 +56,23 @@ After the homework submission deadline, Canvas will automatically assign you 3 s
 
 ## Detailed Requirements
 
-Create a prototype and D3 visualization using the subset of the data and technique you selected. These should not exceed 960 pixels wide, but may vary in height. Place both of these on the **same** webpage, and submit a link in Canvas. This will earn you a minus-level letter grade (e.g. C-, B-, or A-) depending on which technique you selected.
+The technique you choose will determine whether you earn an A-level, B-level, C-level, or lower grade. However, the following will determine whether you earn a minus, normal, or plus letter grade:
 
-To earn a non-minus letter grade (C, B, A), you must include a 1 paragraph (3-5 sentence) writeup about the data (do not plagiarize; properly attribute any text that you did not write yourself), a 1 paragraph (3-5 sentence) writeup about how to interpret your visualization, and finally a 1 paragraph (3-5 sentence) writeup about what you can learn about that data from your visualizations.
+- For a minus-level letter grade (A-, B-, or C-):
+  - Create a prototype and D3 visualization using the subset of the data and technique you selected. 
+  - Both visualizations should not exceed 960 pixels wide, but may vary in height. 
+  - Both visualizations should be placed on the **same** webpage.
 
-To earn a plus letter grade (C+, B+, A+), you must make carefully annotate and customize your D3 visualization. This includes adding legends, labels, highlighting interesting data points in your D3 visualization. Furthermore, you must submit a **professional** website with clear headings, an author bio and photo, and a customized style. 
+- To earn a normal-level letter grade (A, B, or C):
+  - Include a 1 paragraph (3-5 sentence) writeup about the data (do not plagiarize; properly attribute any text that you did not write yourself).
+  - Include a 1 paragraph (3-5 sentence) writeup about how to interpret your visualization.
+  - Include a 1 paragraph (3-5 sentence) writeup about what you can learn about that data from your visualizations.
+
+- To earn a plus-level letter grade (A+, B+, or C+):
+  - Carefully annotate and customize your D3 visualization. This includes adding legends, labels, highlighting interesting data points in your D3 visualization. 
+  - Create a **professional** website with clear headings, an author bio and photo, and a customized style. 
+
+The goal is to have a single professional webpage that provides users all the context necessary to understand the data being visualized. Think about a professional blog post, or even a newspaper/magazine article!
 
 :+1: I *might* advertise really good submissions on Twitter and the VGL website!
 
@@ -70,18 +82,20 @@ Failure to fully complete C-level functionality will result in at most a D-level
 
 ### C-Level Functionality
 
-Pending
+To earn a C-level (C-, C, C+) grade, you must visualize all the rows and 4 columns using a bubble map. Each row in your data should be represented by a circle in your bubble chart. 
+
+Prototype your bubble chart in Tableau, then implement it in D3. The two do not need to be exactly the same. Remember what types of data work well for position, size, and color. Consider how to deal with overlapping circles (make semi-transparent, use open-circle (stroke-only) or other shapes instead of circles, and make sure to include legends where appropriate.
 
 ### B-Level Functionality
 
-To earn a B-level (B-, B, B+) grade, you must visualize all the rows and 5 to 8 columns using a normalized heatmap. Each row in the heatmap should represent a row in your data subset.
+To earn a B-level (B-, B, B+) grade, you must visualize all the rows and 5 to 8 columns using a normalized heatmap. Each row in your data should be represented by a row in your heatmap.
 
-Since each column represents numbers on different scales, you need to normalize each column prior to visualizing using the "Rescaling" method from the [Feature_scaling](https://en.wikipedia.org/wiki/Feature_scaling) wikipedia page. You should do this before importing the data into Tableau or D3. You can use any language or application you prefer for the data processing.
+Since each column represents numbers on different scales, you need to normalize each column prior to visualizing using the "Rescaling" method from the [Feature Scaling](https://en.wikipedia.org/wiki/Feature_scaling) wikipedia page. You should do this before importing the data into Tableau or D3. You can use any language or application you prefer for the data processing.
 
 Prototype your heatmap in Tableau, and then implement it in D3. The two do not need to be exactly the same. Consider how to sort the rows and columns, how to add legends and annotations (especially for normalized data), and what type of color scale to use.  
 
 ### A-Level Functionality
 
-Pending
+To earn a B-level (B-, B, B+) grade, you must visualize all the rows and 5 to 8 columns using either a scatterplot matrix or parallel coordinates. In both cases, you should consider how to use color to encode extra information.
 
-<http://app.rawgraphs.io/>
+If you are creating a scatteplot matrix, prototype your visualization in Tableau then implement it in D3. If you are creating parallel coordinates, prototype your visualization in [RAWGraphs](http://app.rawgraphs.io/) and implement it in D3. The prototype and D3 visualization do not need to be exactly the same. Consider how to order the row and columns being visualized, how to label and annotate, and whether legends are necessary. If you are feeling adventurous, also consider making your visualizations interactive. 
