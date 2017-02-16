@@ -4,11 +4,11 @@ You will practice cleaning data in preparation for [[Homework 2]] using [Trifact
 
 ## Submission
 
-Pending
+You must submit 1 to 2 image files in Canvas under the [Lab 4 Multivariate](https://usfca.instructure.com/courses/1566061/assignments/6642209) assignment. The lab requirements are due at the end of class, but submission will technically be open until 11:59pm.
 
 ## Requirements
 
-Pending
+You must first wrangle the homework 2 data file into a usable format using Trifacta Wrangler to earn 8/10 points. To earn the last 2 points for 10/10, you must then visualize your new dataset in Tableau.
 
 ### Part 1 - Wrangle Data
 
@@ -33,10 +33,23 @@ Pending
 
   <details><summary><b>View Example</b></summary><img src="https://usf-cs360-2017.github.io/lectures/Labs/multivariate/results.png" width="100%"></details>
 
-7. Submit your screenshot in Canvas.
+7. [Submit your screenshot in Canvas](https://usfca.instructure.com/courses/1566061/assignments/6642209). 
+
+Once complete, you will earn 8/10 for the lab.
 
 ### Part 2 - Visualize Data
 
-6. 
+1. Open the TDE file. It should open up Tableau automatically with your wrangled data.
 
-  <summary><details><b>View Example</b></details><img src="https://usf-cs360-2017.github.io/lectures/Labs/multivariate/results.png" width="100%"></summary>
+2. Generate a simple visualization (it does not have to be a multivariate visualization). 
+
+3. Annotate USF and export an image of your visualization (a dashboard is recommended if you need legends). 
+
+  <details><summary><b>View Example</b></summary><img src="https://usf-cs360-2017.github.io/lectures/Labs/multivariate/scatter.png"></details>
+
+4. [Submit your screenshot in Canvas](https://usfca.instructure.com/courses/1566061/assignments/6642209). 
+
+Once complete, you will earn 10/10 for the lab.
+
+
+  
