@@ -10,7 +10,9 @@ Your data should load without issues in Tableau. If not, consider trying to redu
 
 ## Prototypes
 
-Develop one prototype per user in Tableau and include all prototypes on a single dashboard in Tableau.  
+Develop one prototype per user in Tableau. Select from the possible techniques listed on the [[Midterm Project]] page. You are limited to those techniques you can prototype in Tableau for this assignment, but do not have that restriction for the full midterm project.
+
+Create a single 1024 by 768 dashboard in Tableau with all of the prototypes. This will force your group to consider how your visualizations complement each other. Spend time on adding titles, captions, annotations, legends, and so forth. Export your dashboard as an image.
 
 ## Website
 
