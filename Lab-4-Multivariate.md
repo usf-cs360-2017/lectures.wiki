@@ -1,7 +1,6 @@
 You will practice cleaning data in preparation for [[Homework 2]] using [Trifacta Wrangler](https://www.trifacta.com/). 
 
-:rotating_light: If you are speaking next week and do not have a topic listed on the [[Talk Schedule and Topics
-]] page, please post a topic on Piazza ASAP.
+:rotating_light: If you are speaking next week and do not have a topic listed on the [[Talk Schedule and Topics]] page, please post a topic on Piazza ASAP.
 
 ## Submission
 
