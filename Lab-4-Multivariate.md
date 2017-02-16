@@ -31,7 +31,7 @@ Pending
 
 6. When complete, click the "View Summary" button and then the "View Recipe" button. Take a screenshot of your window with both the summary and recipe visible. 
 
-  <summary><details><b>View Example</b></details><img src="https://usf-cs360-2017.github.io/lectures/Labs/multivariate/results.png" width="100%"></summary>
+  <details><summary><b>View Example</b></summary><img src="https://usf-cs360-2017.github.io/lectures/Labs/multivariate/results.png" width="100%"></details>
 
 7. Submit your screenshot in Canvas.
 
