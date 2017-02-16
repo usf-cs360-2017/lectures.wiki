@@ -17,7 +17,7 @@ Create a single 1024 by 768 dashboard in Tableau with all of the prototypes. Thi
 Create a `prototype.html` webpage on your midterm project repository. Your link should have the pattern:
 
 ```
-https://github.com/usf-cs360-2017/midterm-groupname/prototype.html
+https://usf-cs360-2017.github.io/midterm-groupname/prototype.html
 ```
 
 Replace `groupname` with your midterm group name. Please make sure your file is not named `index.html`. You will want to reserve that for your full project, not just the prototype.
