@@ -99,7 +99,7 @@
 
 <tr valign="top">
     <td align="right">2:50pm</td>
-    <td>Vincent (Pending)</td>
+    <td>Vincent (Florence Nightingale)</td>
     <td> Nyssa (<a href="http://www.dear-data.com/">Dear Data</a>)</td>
 </tr>
 
