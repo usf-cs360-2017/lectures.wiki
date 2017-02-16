@@ -34,11 +34,11 @@ No matter which technique you choose, you must prototype the technique, create a
 
 Click the GitHub Classroom link below to create a private GitHub repository for this homework within the `usf-cs360-2017` organization:
 
-:link: Pending
+:link: <https://classroom.github.com/assignment-invitations/386535cee172daacf99585b937c0851b>
 
 You must use this repository and GitHub pages to host your visualizations on the web, and submit a link to your GitHub pages website in Canvas at:
 
-:link: https://usfca.instructure.com/courses/1566061/assignments/6642251
+:link: <https://usfca.instructure.com/courses/1566061/assignments/6642251>
 
 See Canvas for the homework deadline. Please make sure you submit a link to your WEBSITE, which will be in the format:
 
