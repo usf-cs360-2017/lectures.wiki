@@ -1,4 +1,4 @@
-Pending.
+Each group must submit a prototype of their midterm projects. This assignment has several goals: first it forces your group to decide on the subset of data to visualize, second it helps your group get an idea of what the data looks like, and third it forces your group to start working on the [[website|Midterm Website]] for your midterm project.
 
 ## Data Processing
 
