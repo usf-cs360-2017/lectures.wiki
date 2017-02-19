@@ -43,7 +43,7 @@ You must use this repository and GitHub pages to host your visualizations on the
 See Canvas for the homework deadline. Please make sure you submit a link to your WEBSITE, which will be in the format:
 
 ```
-https://github.com/usf-cs360-2017/homework2-username/
+https://usf-cs360-2017.github.io/homework2-username
 ```
 
 Replace `username` with your GitHub username. You can submit this link in Canvas immediately after creating your repository using the GitHub Classroom link above, and continue working on the homework up until the deadline.
