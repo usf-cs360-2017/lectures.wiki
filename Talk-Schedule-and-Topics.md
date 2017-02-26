@@ -71,7 +71,7 @@
 <tr valign="top">
     <td align="right">3:05pm</td>
     <td>David (<a href="http://guns.periscopic.com/?year=2013">Gun Deaths</a>)</td>
-    <td>Charles (Pending)</td>
+    <td>Charles (<a href="https://medium.com/transit-app/transit-maps-apple-vs-google-vs-us-cb3d7cd2c362">Transit Maps</a>)</td>
     <td>Denali (Pending)</td>
 </tr>
 
