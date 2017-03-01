@@ -135,12 +135,12 @@
 
   <td width="33%">
     <sup>03/08 Wednesday</sup><br/>
-    [[Redesign Exercise 2]]
+    [[Prototype Exercise]]
   </td>
 
   <td width="33%">
     <sup>03/10 Friday</sup><br/>
-    [[Lab 6 Evaluation]]
+    [[Prototype Exercise]]
   </td>
 </tr>
 
