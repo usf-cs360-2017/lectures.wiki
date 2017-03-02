@@ -114,7 +114,7 @@
 
   <td width="33%">
     <sup>03/01 Wednesday</sup><br/>
-    [[Redesign Exercise 1]]
+    [[Design Principles]]
   </td>
 
   <td width="33%">
