@@ -1,8 +1,13 @@
-## Lecture Slides
+## Design Slides
 
 - [Design Principles](../blob/master/Design%20and%20Evaluation/Design%20Principles.pdf)
 - [Example 1: Florida Gun Deaths](../blob/master/Design%20and%20Evaluation/Negative%20Space%20Discussion.pdf)
 - [Example 2: How 2012 Stacks Up](../blob/master/Design%20and%20Evaluation/Good%20People%20Bad%20Graphs.pdf)
+
+## Evaluation Slides
+
+- [Evaluation Principles](../blob/master/Design%20and%20Evaluation/Evaluation%20Principles.pdf)
+- [Evaluation Exercises](../blob/master/Design%20and%20Evaluation/Evaluation%20Exercises.pdf)
 
 ## Tableau Workbooks
 
