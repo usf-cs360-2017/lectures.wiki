@@ -170,7 +170,7 @@
   <td width="33%">
     <sup>03/24 Friday</sup><br/>
     [[Lab 7 Interactivity]]<br/>
-    <sup><sub>:memo:</sub></sup> <sub>Due: Midterm Feedback</sub>
+    <sup><sub>:memo:</sub></sup> <sub><strike>Due: Midterm Feedback</strike></sub>
   </td>
 </tr>
 
