@@ -129,7 +129,7 @@
   <td nowrap><sup>07</sup></td>
   <td width="33%">
     <sup>03/06 Monday</sup><br/>
-    [[Evaluation Principles]]<br/>
+    [[Evaluation Principles|Design Principles]]<br/>
     <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Midterm Prototype]]</sub>
   </td>
 
