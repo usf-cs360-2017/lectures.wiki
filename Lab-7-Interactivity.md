@@ -1,5 +1,7 @@
 You will practice creating an interactive visualization in D3 for this lab. You will be asked to submit a Blockbuilder link to your interactive visualization by 
 
+:rotating_light: **Your midterm feedback is due today!**
+
 :rotating_light: If you are signed up to give one of the [[Data Vis Talks]] next week and have not yet posted a topic on Piazza for approval, please do so ASAP. You will lose points if you present an un-approved topic.
 
 ## Submission
