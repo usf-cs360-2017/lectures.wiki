@@ -63,7 +63,7 @@
 
 <tr valign="top">
     <td align="right">2:50pm</td>
-    <td>Mohamed (Pending)</td>
+    <td>Mohamed (US Military <a href="http://www.visualcapitalist.com/u-s-military-personnel-deployments-country/">Deployment</a> and <a href="https://www.washingtonpost.com/news/wonk/wp/2013/01/07/everything-chuck-hagel-needs-to-know-about-the-defense-budget-in-charts/">Spending<a>)</td>
     <td>Marbo (<a href="http://www.healthdata.org/results/data-visualizations">VisHub Health Data</a>)</td>
     <td>Brian (Pending)</td>
 </tr>
