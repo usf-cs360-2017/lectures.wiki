@@ -58,7 +58,7 @@
     <td align="right">2:35pm</td>
     <td>Gilbert (<a href="https://medium.com/@uwdata/surprise-maps-showing-the-unexpected-e92b67398865">Surprise Maps</a>)</td>
     <td>Kaishvi (<a href="http://poly-graph.co/">Polygraph</a>)</td>
-    <td>Michael (<a href="https://www.virtualitics.com/">Virtualitics</a>)</td>
+    <td>Michael (VR and Visualization)</td>
 </tr>
 
 <tr valign="top">
