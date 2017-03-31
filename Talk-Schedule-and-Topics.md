@@ -58,7 +58,8 @@
     <td align="right">2:35pm</td>
     <td>Gilbert (<a href="https://medium.com/@uwdata/surprise-maps-showing-the-unexpected-e92b67398865">Surprise Maps</a>)</td>
     <td>Kaishvi (<a href="http://poly-graph.co/">Polygraph</a>)</td>
-    <td>Michael (VR and Visualization)</td>
+    <td>Michael (<a href="https://arxiv.org/pdf/1410.7670">Virtual</a> <a href="http://graphics.wsj.com/3d-nasdaq/
+">Reality</a>)</td>
 </tr>
 
 <tr valign="top">
