@@ -1,19 +1,23 @@
-For your final project, you must create a series of interactive visualizations that provide insight into a complex dataset. There are several assignments related to this final project:
+For your final project, you must create a series of interactive visualizations that provide insight into a complex dataset. You must create a professional Github Pages website for your project. There are several other assignments related to this final project:
 
 [[Project Dataset]]  
 [[Project Sketch]]  
 [[Project Prototype]]  
 [[Project Presentations]]  
 
-## Project Requirements
+## Project Submission
 
-You must create a professional Github Pages website for your project. Click the following GitHub classroom link to generate your final project repository and website:
+Click the following GitHub classroom link to generate your final project repository and website:
 
 <https://classroom.github.com/assignment-invitations/6baddc66e3267b7d99f00e58a15a8968>
 
-You must submit the above link in Canvas under the assignment:
+You must submit the GitHub website associated with your repository in Canvas under the assignment:
 
 <https://usfca.instructure.com/courses/1566061/assignments/6643820>
+
+This link is due at 11:59pm on Sunday, May 14th. Keep in mind you can submit your link early, and continue working on your website up until the deadline.
+
+## Website Requirements
 
 Your website should contain the following elements:
 
