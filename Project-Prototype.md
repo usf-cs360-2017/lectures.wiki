@@ -38,4 +38,11 @@ Please bring your laptops so that each of you can view and interact with the pro
 
 ### Feedback Groups
 
-Pending
+Groups were determined using <https://www.random.org/lists/> in "Advanced Mode" with the pregenerated randomization based on the persistent identifier `usf-cs360-sp2017`.
+
+- **Group A (6)**: Michael, Jordan, David, Jay, Mohamed, Arseniy
+- **Group B (5)**: Mathew, Hume, Yuanyuan, Kanika, Saman
+- **Group C (5)**: Sherry, Marilyn, Chezka, Marbo, John
+- **Group D (5)**: Denali, Brian, Anaelia, Nyssa, Sean
+- **Group E (6)**: Miguel, Lance, Vincent, Shouvik, Chun Hei, Gilbert
+- **Group F (5)**: Joseph, Gordon, Monica, Lan, Kaishvi
