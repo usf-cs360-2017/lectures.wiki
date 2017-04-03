@@ -1,6 +1,8 @@
 ## Requirements
 
-Pending
+Create a single 1024 by 768 dashboard in Tableau of your final project dataset with a handful of visualizations (3 to 6ish). You can choose any subset of your dataset if your dataset is too large. Use any of the available visualizations in Tableau. 
+
+These do *not* have to be the visualizations you plan to use in your final project. This is just to make sure your data is small enough to load into Tableau (that is a good indicator it is small enough for D3), and that you start exploring some of the data.
 
 ## Submission
 
