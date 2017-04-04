@@ -100,15 +100,27 @@ Choose whichever technique you are more interested in---all are worth the same a
 
 ### B-Level Functionality
 
-To earn a B-level (B-, B, B+) grade, you must complete the C-level requirements and ???.
+To earn a B-level (B-, B, B+) grade, you must complete the C-level requirements and implement details-on-demand interaction. For example, show details when the mouse hovers over a region and/or symbol. You should implement this in base D3---please do not use a tooltip library. 
 
-C-level requirements plus details-on-demand interactivity.
+Your details should be readable and informative. Think about which details will be useful, and adjust the formatting of the text as appropriate. 
 
 ### A-Level Functionality
 
-To earn a B-level (B-, B, B+) grade, you must complete the B-level requirements and ???.
+To earn a B-level (B-, B, B+) grade, you must complete the B-level requirements and either (1) zooming and panning, (2) filtering, or (3) brushing. Choose only one type of additional interactivity to implement. 
 
-B-level requirements plus zoom, filter, or brush interactivity.
+Zooming and panning will work with any visualization type, but can be tricky to properly scale the size of symbols. Here are some examples specific for maps for zooming/panning:
+
+- [Zoomable Geography](http://bl.ocks.org/mbostock/2374239)
+- [Zoom to Bounding Box II](http://bl.ocks.org/mbostock/9656675)
+- [Zoom to Bounding Box](http://bl.ocks.org/mbostock/4699541)
+
+For brushing or filtering, you will need to be creative. You should choose a column in the dataset with semi-categorical information (or a date/time column), and then how you want to control which information is brushed/filtered. You could add a linked visualization to control what information is brushed or filtered, or add HTML form controls to your page to control this. See the following blocks for examples:
+
+- [SVG Controls](https://github.com/mbostock/d3/wiki/SVG-Controls)
+- [Sortable Bar Chart](http://bl.ocks.org/mbostock/3885705)
+- [Dispatching Events](http://bl.ocks.org/mbostock/5872848)
+
+Alternatively, if you use a non-proportional symbol map, you could brush/filter other points based on a characteristic of a clicked symbol. For example, if you clicked on a symbol that was opened in April, you could brush all other symbols that occurred in April. 
 
 ### Plus/Minus Letter Grades
 
