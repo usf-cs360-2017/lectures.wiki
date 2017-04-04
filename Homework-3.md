@@ -46,7 +46,13 @@ You may use the same projection provided in lecture for the San Francisco region
 
 ## Grade Breakdown
 
-Pending
+| Letter | Requirement |
+|:------:|:------------|
+| C      | Static visualization with projected district or neighborhood base map. |
+| B      | C-level requirements plus details-on-demand interactivity. |
+| A      | B-level requirements plus zoom, filter, or brush interactivity. |
+
+No matter which technique you choose, you must prototype the technique, create a D3 version complete with legends (if appropriate), and create a professional website presenting your findings. See the [Requirements](#requirements) section for more details.
 
 ## Submission
 
@@ -74,4 +80,44 @@ After the homework submission deadline, Canvas will automatically assign you 3 s
 
 ## Requirements
 
-Pending
+The amount of interactivity you implement will determine whether you earn an A-level, B-level, C-level, or lower grade. The additional context you provide will determine whether you earn a minus, normal, or plus letter grade. See below for details.
+
+### D-Level Functionality
+
+Failure to fully complete C-level functionality will result in at most a D-level (D-, D, D+) grade.
+
+### C-Level Functionality
+
+To earn a C-level (C-, C, C+) grade, you must ???.
+
+Static visualization with projected district or neighborhood base map.
+
+### B-Level Functionality
+
+To earn a B-level (B-, B, B+) grade, you must complete the C-level requirements and ???.
+
+C-level requirements plus details-on-demand interactivity.
+
+### A-Level Functionality
+
+To earn a B-level (B-, B, B+) grade, you must complete the B-level requirements and ???.
+
+B-level requirements plus zoom, filter, or brush interactivity.
+
+### Plus/Minus Letter Grades
+
+The following will determine whether you earn a minus, normal, or plus letter grade:
+
+- For a minus-level letter grade (A-, B-, or C-):
+  - Properly submit a D3 visualization on time meeting the minimum requirements.
+
+- For a normal-level letter grade (A, B, or C):
+  - Include a 1 paragraph (3-5 sentence) writeup about the data (do not plagiarize; properly attribute any text that you did not write yourself).
+  - Include a 1 paragraph (3-5 sentence) writeup about how to interpret your visualization.
+  - Include a 1 paragraph (3-5 sentence) writeup about what you can learn about that data from your visualization.
+
+- To earn a plus-level letter grade (A+, B+, or C+):
+  - Carefully annotate and customize your D3 visualization. This includes adding legends, labels, highlighting interesting data points in your D3 visualization.
+  - Create a **professional** website with clear headings, an author bio and photo, and a customized style.
+
+The goal is to have a single professional webpage that provides users all the context necessary to understand the data being visualized. Think about a professional blog post, or even a newspaper/magazine article!
