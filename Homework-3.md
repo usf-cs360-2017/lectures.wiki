@@ -88,9 +88,15 @@ Failure to fully complete C-level functionality will result in at most a D-level
 
 ### C-Level Functionality
 
-To earn a C-level (C-, C, C+) grade, you must ???.
+To earn a C-level (C-, C, C+) grade, you must visualize this dataset as a choropleth, proportional symbol map, or a non-proportional symbol map (including a basemap with either SF districts or neighborhoods). Here are some hints for each technique:
 
-Static visualization with projected district or neighborhood base map.
+- **Non-Proportional Symbol Map:** This option should show the location of every individual request made. You will need to properly parse the "Point" column, and can use any underlying boundary map. You should encode an additional piece of information using color, and show a color legend. You may decide what information you encode by color. For example, you can color by the "Source", "Request Type", "Opened", or "Status" columns. Also, consider how to use shape, stroke, and opacity of the symbols effectively.
+
+- **Proportional Symbol Map:** You will need to nest and rollup the data by either district or neighborhood, and visualize some kind of count or ratio using the size of each symbol. (You should also provide a size legend too.) You should choose the appropriate underlying boundary map based on your choice. You will also need to calculate the "center" of that region to place each the symbol. You should be able to use [`d3.geoPath.centroid()`](https://github.com/d3/d3-geo/blob/master/README.md#path_centroid), but it might be easier to just [find the bounding box](http://stackoverflow.com/questions/12062561/calculate-svg-path-centroid-with-d3-js) for a region and calculate the center pixel location.
+
+- **Choropleth Map:** You will need to nest and rollup the data by either district or neighborhood. You should choose the appropriate underlying boundary map based on your choice. You should also provide a color legend. You may also want to consider using a threshold scale instead of a linear scale. Consider what color scales make the most sense for your data, and how to use color (or lack thereof) for the other map components (such as boundaries between regions).
+
+Choose whichever technique you are more interested in---all are worth the same amount of points.
 
 ### B-Level Functionality
 
