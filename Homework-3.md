@@ -4,7 +4,43 @@ Pending
 
 ## Dataset
 
-Pending
+We will use the 311 Tree Maintenance dataset for this homework assignment:
+
+:link: <https://data.sfgov.org/City-Infrastructure/Tree-Maintenance-2016/d9d2-cuwu> 
+
+Only tree maintenance requires are included. Requests marked as transferred, canceled, duplicated, or invalid were removed. Requests without valid GPS coordinates, district, or neighborhood information were also removed.
+
+However, 311 is going to update the dataset soon and it will be unavailable during that time. Instead of working with the dataset directly, I encourage you to download either the CSV or JSON file to include in your repository.
+
+## Boundaries
+
+You should show some district or neighborhood boundaries (or both) no matter which visualization technique you choose. However, some techniques will work better with different underlying boundaries.
+
+### District Boundaries
+
+The supervisor district boundaries can be downloaded at:
+
+:link: <https://data.sfgov.org/Geographic-Locations-and-Boundaries/Supervisor-Districts-as-of-April-2012/xz9b-wyfc>
+
+These *should* match the supervisor districts listed in the data file.
+
+### Neighborhood Boundaries
+
+The SF neighborhood boundaries are more tricky, as there are multiple conflicting definitions of a "neighborhood" available. It looks like the following set of boundaries are the closest match to the ones used by 311:
+
+- [SF Find Neighborhoods](https://data.sfgov.org/Geographic-Locations-and-Boundaries/SF-Find-Neighborhoods/pty2-tcw4): Created by the Office of Neighborhood Services for use with the SF Find tool.
+
+If you use the above file, keep in mind that there are no boundaries defined for the "Fisherman's Wharf" and "St. Mary's Park" neighborhoods. Everything else should match one of the boundaries exactly.
+
+If you are not trying to match the neighborhood names to the data file, then you can use any of the neighborhood boundaries available. Other options include:
+
+- [Neighborhood Groups](https://data.sfgov.org/Geographic-Locations-and-Boundaries/Neighborhood-Groups-Map/iacs-ws63): Created by the Department of City Planning.
+
+- [Analysis Neighborhoods](https://data.sfgov.org/Geographic-Locations-and-Boundaries/Analysis-Neighborhoods/p5b7-5n3h): Created by the Department of Public Health and the Office of Housing and Community Development by grouping 2010 Census tracts.
+
+- [Realtor Neighborhoods](https://data.sfgov.org/Geographic-Locations-and-Boundaries/Realtor-Neighborhoods/5gzd-g9ns): Created by the San Francisco Association of Realtors (SFAR).
+
+You may use the same projection provided in lecture for the San Francisco region.
 
 ## Grade Breakdown
 
