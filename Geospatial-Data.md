@@ -1,6 +1,7 @@
 ## Lecture Slides
 
-Pending
+- [Geospatial Data](../blob/master/Geospatial/Geographic%20Data.pdf)
+- [Geospatial Data Visualization](../blob/master/Geospatial/Geographic%20Visualization.pdf)
 
 ## D3 Examples
 
