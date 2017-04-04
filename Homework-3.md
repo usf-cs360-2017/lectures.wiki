@@ -1,6 +1,8 @@
 # Geospatial Data Visualization
 
-Pending
+For this homework assignment, you must use a geospatial data visualization technique to visualize data from the "311 Tree Maintenance Requests" dataset.
+
+The techniques allowed for this homework include: non-proportional symbol map, proportional symbol map, choropleth, or hexbin map.
 
 ## Dataset
 
