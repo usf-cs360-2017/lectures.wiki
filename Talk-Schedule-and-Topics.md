@@ -89,7 +89,7 @@
 <tr valign="top">
     <td align="right">2:20pm</td>
     <td>Jay (<a href="https://datausa.io/profile/geo/san-francisco-ca/">Data USA: SF</a>)</td>
-    <td>Mathew (Pending)</td>
+    <td>Mathew (<a href="http://www.r2d3.us/visual-intro-to-machine-learning-part-1/">R2D3</a>)</td>
 </tr>
 
 <tr valign="top">
@@ -101,7 +101,7 @@
 <tr valign="top">
     <td align="right">2:50pm</td>
     <td>Vincent (Florence Nightingale)</td>
-    <td> Nyssa (<a href="http://www.dear-data.com/">Dear Data</a>)</td>
+    <td>Nyssa (<a href="http://www.dear-data.com/">Dear Data</a>)</td>
 </tr>
 
 <tr valign="top">
@@ -132,7 +132,7 @@
 
 <tr valign="top">
     <td align="right">2:50pm</td>
-    <td>Yuanyuan (<a href="http://www.ibtimes.com/emotions-mapped-human-body-most-accurate-visualization-emotion-related-bodily-sensations-photo">Visualizing</a> <a href="https://blogs.scientificamerican.com/sa-visual/data-visualization-and-feelings/"Emotions</a>)</td>
+    <td>Yuanyuan (<a href="http://www.ibtimes.com/emotions-mapped-human-body-most-accurate-visualization-emotion-related-bodily-sensations-photo">Visualizing</a> <a href="https://blogs.scientificamerican.com/sa-visual/data-visualization-and-feelings/">Emotions</a>)</td>
 </tr>
 
 <tr valign="top">
