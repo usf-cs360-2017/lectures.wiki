@@ -95,7 +95,7 @@
 <tr valign="top">
     <td align="right">2:35pm</td>
     <td>Joseph (Pending)</td>
-    <td>Jordan (Pending)</td>
+    <td>Jordan (<a href="http://playground.tensorflow.org/">Tensor Flow</a>)</td>
 </tr>
 
 <tr valign="top">
