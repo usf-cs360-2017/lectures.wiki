@@ -88,7 +88,7 @@
 
 <tr valign="top">
     <td align="right">2:20pm</td>
-    <td>Jay (<a href="https://datausa.io/profile/geo/san-francisco-ca/">Data USA: SF</a>)</td>
+    <td>Jay (WebGL)</td>
     <td>Mathew (<a href="http://www.r2d3.us/visual-intro-to-machine-learning-part-1/">R2D3</a>)</td>
 </tr>
 
