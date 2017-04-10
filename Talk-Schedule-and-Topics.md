@@ -107,7 +107,7 @@
 <tr valign="top">
     <td align="right">3:05pm</td>
     <td>John (<a href="https://www.census.gov/dataviz/visualizations/stem/stem-html/">Visualizing</a> <a href="http://viz.ged-project.de/">Flow</a>)</td>
-    <td>Saman (Pending)</td>
+    <td>Saman (<a href="http://lewislehe.com/">Lewis Lehe</a>)</td>
 </tr>
 
 <tr><td colspan="4">&nbsp;</td></tr>
