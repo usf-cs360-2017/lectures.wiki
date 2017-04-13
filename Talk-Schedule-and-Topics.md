@@ -100,7 +100,7 @@
 
 <tr valign="top">
     <td align="right">2:50pm</td>
-    <td>Vincent (Florence Nightingale)</td>
+    <td><strike>Vincent (Florence Nightingale)</strike></td>
     <td>Nyssa (<a href="http://www.dear-data.com/">Dear Data</a>)</td>
 </tr>
 
@@ -141,6 +141,19 @@
 </tr>
 
 <tr><td colspan="4">&nbsp;</td></tr>
+
+<!-- ------------------------- -->
+<tr valign="top">
+    <th>Week 14</th>
+    <th rowspan="5">&nbsp;</th>
+    <th rowspan="5">&nbsp;</th>
+    <th><em>Fri 05/05</em></th>
+</tr>
+
+<tr valign="top">
+    <td align="right">2:20pm</td>
+    <td>Vincent (Florence Nightingale)</td>
+</tr>
 
 </tbody>
 </table>
