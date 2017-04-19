@@ -1,6 +1,7 @@
 ## Lecture Slides
 
-
+- [Visualizing Hierarchy](../blob/master/Hierarchy/Visualizing%20Hierarchy.pdf)
+- [Visualizing Hierarchy - Tree of Life](../blob/master/Hierarchy/Visualizing%20Hierarchy%20-%20Tree%20of%20Life.pdf)
 
 ## D3 Examples
 
