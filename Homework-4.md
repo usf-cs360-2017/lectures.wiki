@@ -10,9 +10,17 @@ The Java 8 API hierarchy can be downloaded as a CSV file at:
 
 The parent of each node can be parsed from the `name` field in the same way the `flare.csv` file was parsed in class.
 
+You can choose to visualize the entire tree starting at the root `java` node or one of the subtrees starting at a child node of the root (like `java.lang`, `java.awt`, `java.util`, etc.). Please choose a decent-sized subtree with height of at least 3 (excludes subtrees like `java.math` and `java.sql`). 
+
 ## Grade Breakdown
 
-Pending
+| Letter | Requirement |
+|:------:|:------------|
+| C      | Implement two different node link diagrams. |
+| B      | C-level requirements plus two different space-filling diagrams (NOT including sunburst). |
+| A      | B-level requirements plus a sunburst diagram. |
+
+No matter which level you choose, you must implement your visualization using D3 version 4, and create a professional website presenting your findings. See the [Requirements](#requirements) section for more details. 
 
 ## Submission
 
