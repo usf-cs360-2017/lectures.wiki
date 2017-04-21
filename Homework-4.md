@@ -48,15 +48,22 @@ After the homework submission deadline, Canvas will automatically assign you 3 s
 
 ## Requirements
 
-Pending
+The number of techniques you implement will determine your base letter grade. The additional context you provide will determine whether you earn a minus, normal, or plus letter grade. See below for details.
 
 ### D-Level Functionality
 
-Pending
+Failure to fully complete C-level functionality will result in at most a D-level (D-, D, D+) grade.
 
 ### C-Level Functionality
 
-Pending
+To earn a C-level (C-, C, C+) grade, you must visualize this dataset using two different node-link diagrams. Specifically:
+
+- One visualization must use a traditional tree node layout and one must use a dendrogram layout. 
+- One visualization must use straight edges and one must use curved edges.
+- One visualization must be rectangular (using Cartesian coordinates) and one must be circular (using polar coordinates).
+- Each node should be colored by depth. **You may not use the same color scheme as the homework example.**
+
+Try to choose different combinations than the ones illustrated in class.
 
 ### B-Level Functionality
 
@@ -66,4 +73,28 @@ Pending
 
 Pending
 
+### Plus/Minus Letter Grades
 
+The following will determine whether you earn a minus, normal, or plus letter grade:
+
+- For a minus-level letter grade (A-, B-, or C-):
+
+  - Properly submit your homework on time meeting the minimum requirements.
+
+- For a normal-level letter grade (A, B, or C):
+
+  - For each visualization you implement, include a 1 paragraph (3-5 sentence) writeup about which technique you implemented (e.g. traditional rectangular tree layout with straight edges), and one thing that is easy to determine from that specific technique (e.g. it is easy to determine the depth of each node).
+
+  - For each visualization you implement, show tooltips on hover. You can use the code provided in class for this, or implement your own custom tooltips.
+
+  - Create a professional website with clear headings, an author bio and photo, and a customized style.
+
+- To earn a plus-level letter grade (A+, B+, or C+):
+
+  - Implement filtering and/or zooming for at least one visualization. These examples might be useful:
+
+    - Pending
+
+    Most of these examples are in D3 version 3, so you will have to adapt that code for version 4!
+
+The goal is to have a single professional webpage that provides users all the context necessary to understand the data being visualized. Think about a professional blog post, or even a newspaper/magazine article!
