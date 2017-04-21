@@ -291,7 +291,7 @@
 
   <td width="33%">
     <sup>05/05 Friday</sup><br/>
-    <em>[[Pending]]</em><br/>
+    <em>[[Data Vis Talks]]</em><br/>
     <sup><sub>:memo:</sub></sup> <sub>Due: Feedback 4</sub>
   </td>
 </tr>
