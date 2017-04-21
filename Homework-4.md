@@ -69,11 +69,21 @@ Try to choose different combinations than the ones illustrated in class.
 
 ### B-Level Functionality
 
-Pending
+To earn a B-level (B-, B, B+) grade, you must implement the C-level functionality **and** two different space-filling techniques (except NOT sunbursts). Specifically:
+
+- The area (either of the circle or rectangle) should be proportionate to the `size` attribute. 
+- Each node should be colored by the `size` attribute. **You may not use the same color scheme as the homework example.**
+
+You may choose to implement the circle packing, treemap, or partition layouts. Try to modify some of the layout parameters (such as padding) to your liking.
 
 ### A-Level Functionality
 
-Pending
+To earn a A-level (A-, A, A+) grade, you must implement the B-level functionality **and** a sunburst. Specifically:
+
+- The area of the arcs should be proportionate to the `size` attribute. 
+- Each node should be colored by the `size` attribute. **You may not use the same color scheme as the homework example.**
+
+You need to add `path` elements for nodes instead of `rect` or `circle` elements, and use the polar coordinates and the [`arc`](https://github.com/d3/d3-shape#arc) generator in D3.
 
 ### Plus/Minus Letter Grades
 
