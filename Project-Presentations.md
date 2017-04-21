@@ -32,7 +32,7 @@ Failure to meet all three requirements above will result in a 0/20 grade for thi
 
 ## Schedule
 
-The videos will be shown in the 3 hour final exam slot for this class from 3:00pm to 6:00pm on Monday May 5, 2017 in LS 307. The schedule will be:
+The videos will be shown in the 3 hour final exam slot for this class from 3:00pm to 6:00pm on Monday May 15, 2017 in LS 307. The schedule will be:
 
 | Time             | Description         |
 |:----------------:|:--------------------|
