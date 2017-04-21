@@ -50,6 +50,8 @@ After the homework submission deadline, Canvas will automatically assign you 3 s
 
 The number of techniques you implement will determine your base letter grade. The additional context you provide will determine whether you earn a minus, normal, or plus letter grade. See below for details.
 
+**All SVGs should be under 960 pixels in width, but have no height restrictions!**
+
 ### D-Level Functionality
 
 Failure to fully complete C-level functionality will result in at most a D-level (D-, D, D+) grade.
@@ -89,12 +91,27 @@ The following will determine whether you earn a minus, normal, or plus letter gr
 
   - Create a professional website with clear headings, an author bio and photo, and a customized style.
 
-- To earn a plus-level letter grade (A+, B+, or C+):
+- To earn a plus-level letter grade (A+, B+, or C+), choose to implement ONE of the following for at least one visualization:
 
   - Implement filtering and/or zooming for at least one visualization. These examples might be useful:
 
-    - Pending
+    - [Collapsible Tree](https://bl.ocks.org/mbostock/4339083)
+    - [Collapsible Indented Tree](https://bl.ocks.org/mbostock/1093025)
+    - [Zoomable Circle Packing](https://bl.ocks.org/mbostock/7607535)
+    - [Zoomable Sunburst](https://bl.ocks.org/mbostock/4348373)
+    - [Zoomable Partition](https://bl.ocks.org/mbostock/1005873)
+    - [Zoomable Treemap](https://bost.ocks.org/mike/treemap/)
 
     Most of these examples are in D3 version 3, so you will have to adapt that code for version 4!
+
+  - INSTEAD of tooltips on hover, try to include readable labels on at least one visualization. When there is not room for the text, you should NOT draw overlapping labels (e.g. too small circles in circle packing). These examples might be useful:
+
+    - [Radial Dendrogram (Labeled)](https://bl.ocks.org/mbostock/4339607)
+    - [Traditional Tree (Labeled)](https://bl.ocks.org/mbostock/4339184)
+    - [Circle Packing (Labeled)](https://bl.ocks.org/mbostock/4063530)
+    - [Circle Packing (Labeled, v4)](https://bl.ocks.org/mbostock/ca5b03a33affa4160321)
+    - [Partition (Labeled)](https://bl.ocks.org/mbostock/4347473)
+    - [Partition (Labeled, v4)](https://bl.ocks.org/mbostock/2e73ec84221cb9773f4c)
+    - [Nested Treemap (Labeled, v4)](https://bl.ocks.org/mbostock/911ad09bdead40ec0061)
 
 The goal is to have a single professional webpage that provides users all the context necessary to understand the data being visualized. Think about a professional blog post, or even a newspaper/magazine article!
