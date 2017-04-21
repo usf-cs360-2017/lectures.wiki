@@ -26,7 +26,7 @@ No matter which level you choose, you must implement your visualization using D3
 
 Click the GitHub Classroom link below to create a private GitHub repository for this homework within the `usf-cs360-2017` organization:
 
-:link: pending
+:link: https://classroom.github.com/assignment-invitations/7871123b149405e6aa172dbf20eb3fad
 
 You must use this repository and GitHub pages to host your visualizations on the web, and submit a link to your GitHub pages website in Canvas at:
 
