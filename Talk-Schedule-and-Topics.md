@@ -122,7 +122,7 @@
 
 <tr valign="top">
     <td align="right">2:20pm</td>
-    <td>Chezka (Pending)</td>
+    <td>Chezka (<a href="https://interactive.twitter.com/">Twitter Visualizations</a>)</td>
 </tr>
 
 <tr valign="top">
