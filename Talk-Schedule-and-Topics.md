@@ -127,7 +127,7 @@
 
 <tr valign="top">
     <td align="right">2:35pm</td>
-    <td>Shouvik (Pending)</td>
+    <td>Shouvik (<a href="https://vega.github.io/vega/">Vega</a>)</td>
 </tr>
 
 <tr valign="top">
