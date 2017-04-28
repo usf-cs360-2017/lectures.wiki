@@ -137,7 +137,7 @@
 
 <tr valign="top">
     <td align="right">3:05pm</td>
-    <td>Hume (Pending)</td>
+    <td>Hume (<a href="https://shiny.rstudio.com/">shiny</a> and <a href="http://ggplot2.tidyverse.org/">ggplot2</a>)</td>
 </tr>
 
 <tr><td colspan="4">&nbsp;</td></tr>
