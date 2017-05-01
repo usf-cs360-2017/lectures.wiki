@@ -280,7 +280,7 @@
   <td nowrap><sup>15</sup></td>
   <td width="33%">
     <sup>05/01 Monday</sup><br/>
-    [[Text Data]]<br/>
+    [[Random Demos]]<br/>
     <sup><sub>:alarm_clock:</sub></sup> <sub>Due: [[Homework 4]]</sub>
   </td>
 
