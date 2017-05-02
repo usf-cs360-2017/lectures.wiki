@@ -286,7 +286,7 @@
 
   <td width="33%">
     <sup>05/03 Wednesday</sup><br/>
-    [[Distribution Data]]
+    [[Random Demos]]
   </td>
 
   <td width="33%">
@@ -307,7 +307,7 @@
 
   <td width="33%">
     <sup>05/10 Wednesday</sup><br/>
-    [[Course Conclusion]]<br/>
+    [[Prototype Evaluation]]<br/>
     <div align="right"><sub>Classes End</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
