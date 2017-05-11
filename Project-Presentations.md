@@ -14,7 +14,7 @@ You must submit your demo video under the "Final Demo" assignment in Canvas at:
 
 <https://usfca.instructure.com/courses/1566061/assignments/6643819>
 
-**This video is due at 11:59am on Sunday, May 14th.** This is to give the instructor time to download and prepare for the final video presentations on Monday, May 15th.
+**This video is due at 11:59pm on Sunday, May 14th.** This is to give the instructor time to download and prepare for the final video presentations on Monday, May 15th.
 
 **Do not leave this to the last minute.** Please keep in mind the time it takes to upload videos in Canvas. The deadline provided is when your video must be fully submitted by, not the when to start submitting your video!
 
